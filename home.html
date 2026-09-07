@@ -1,526 +1,436 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="si">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="google-site-verification" content="BMHkhYZU9dXydAXNeOQS6qTxHwWy3fks_G80neTncsY">
-    <meta name="google-site-verification" content="googlee1fc35545edd459a">
-    <title>CeylonSteps — Sri Lanka Travel Journal & Offline Map Companion</title>
-    <meta name="description" content="An offline-first, privacy-focused Android travel journal for Sri Lanka. Trace routes, drop 3D photo pins, explore 100+ destinations, and sync to Google Drive.">
+    <meta name="google-site-verification" content="googlee1fc35545edd459a" />
+    <meta name="google-site-verification" content="googlee1fc35545edd459a.html" />
+    <title>Slashboard - විශේෂාංග සහ උපදෙස් | Home</title>
+    <meta name="description" content="Slashboard Sinhala Keyboard Features, Typing Guide, and Usage Instructions in Sinhala.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Sinhala:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
         :root {
-            --primary: #0f766e;
-            --primary-hover: #115e59;
-            --primary-light: #ccfbf1;
-            --dark: #0f172a;
-            --text-main: #334155;
-            --text-muted: #64748b;
-            --bg-page: #f8fafc;
-            --card-bg: #ffffff;
-            --border: #e2e8f0;
-            --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
-            --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
-            --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+            --primary: #4F46E5;
+            --primary-light: #6366F1;
+            --primary-dark: #3730A3;
+            --accent: #10B981;
+            --bg-gradient: linear-gradient(135deg, #0B0F19 0%, #171B26 50%, #0B0F19 100%);
+            --card-bg: rgba(26, 32, 48, 0.85);
+            --card-border: rgba(255, 255, 255, 0.08);
+            --text-main: #F8FAFC;
+            --text-muted: #94A3B8;
+            --radius: 16px;
         }
 
         * {
-            box-sizing: border-box;
             margin: 0;
             padding: 0;
+            box-sizing: border-box;
+            font-family: 'Plus Jakarta Sans', 'Noto Sans Sinhala', sans-serif;
         }
 
         body {
-            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--bg-gradient);
             color: var(--text-main);
-            background-color: var(--bg-page);
-            line-height: 1.65;
-            -webkit-font-smoothing: antialiased;
+            min-height: 100vh;
+            line-height: 1.7;
         }
 
-        /* Top Navbar */
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Navbar */
         nav {
-            position: sticky;
-            top: 0;
-            z-index: 1000;
+            padding: 20px 0;
             display: flex;
             justify-content: space-between;
             align-items: center;
-            padding: 18px 8%;
-            background: rgba(255, 255, 255, 0.92);
+            border-bottom: 1px solid var(--card-border);
             backdrop-filter: blur(12px);
-            border-bottom: 1px solid var(--border);
+            position: sticky;
+            top: 0;
+            z-index: 100;
         }
 
-        .brand-logo {
+        .logo {
             display: flex;
             align-items: center;
-            gap: 10px;
+            gap: 12px;
             text-decoration: none;
-            font-size: 22px;
+            color: #fff;
             font-weight: 800;
-            color: var(--dark);
-            letter-spacing: -0.5px;
+            font-size: 1.3rem;
         }
 
-        .brand-logo span.badge-flag {
-            font-size: 24px;
-        }
-
-        .nav-actions {
+        .logo-badge {
+            background: linear-gradient(135deg, #4F46E5, #EC4899);
+            width: 36px;
+            height: 36px;
+            border-radius: 10px;
             display: flex;
             align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+        }
+
+        .nav-links {
+            display: flex;
             gap: 20px;
+            align-items: center;
         }
 
-        .nav-actions a {
-            text-decoration: none;
+        .nav-links a {
             color: var(--text-muted);
-            font-size: 14px;
+            text-decoration: none;
             font-weight: 600;
-            transition: color 0.2s ease;
+            font-size: 0.95rem;
+            transition: color 0.2s;
         }
 
-        .nav-actions a:hover {
-            color: var(--primary);
+        .nav-links a:hover, .nav-links a.active {
+            color: #fff;
         }
 
-        .btn-nav {
-            background-color: var(--primary);
-            color: #ffffff !important;
-            padding: 8px 18px;
-            border-radius: 8px;
-            transition: background 0.2s ease;
-        }
-
-        .btn-nav:hover {
-            background-color: var(--primary-hover);
-        }
-
-        /* Hero Header */
-        .hero {
-            max-width: 1000px;
-            margin: 0 auto;
-            padding: 90px 24px 60px;
+        .header-section {
+            padding: 50px 0 30px;
             text-align: center;
         }
 
-        .pill-tag {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            background-color: var(--primary-light);
-            color: var(--primary-hover);
-            font-size: 13px;
+        .header-section h1 {
+            font-size: 2.8rem;
+            font-weight: 800;
+            margin-bottom: 16px;
+            background: linear-gradient(to right, #FFFFFF, #C7D2FE, #818CF8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .header-section p {
+            color: var(--text-muted);
+            font-size: 1.15rem;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* Section Layout */
+        .section-card {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: var(--radius);
+            padding: 36px;
+            margin-bottom: 32px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+        }
+
+        .section-title {
+            font-size: 1.6rem;
             font-weight: 700;
-            padding: 6px 16px;
-            border-radius: 9999px;
-            margin-bottom: 24px;
-            letter-spacing: 0.2px;
-        }
-
-        .hero h1 {
-            font-size: clamp(34px, 5vw, 54px);
-            font-weight: 800;
-            color: var(--dark);
-            line-height: 1.15;
-            letter-spacing: -1.2px;
-            margin-bottom: 22px;
-        }
-
-        .hero h1 span {
-            color: var(--primary);
-        }
-
-        .hero p {
-            font-size: clamp(16px, 2vw, 19px);
-            color: var(--text-muted);
-            max-width: 720px;
-            margin: 0 auto 36px;
-            font-weight: 400;
-        }
-
-        .hero-cta {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            gap: 16px;
-            flex-wrap: wrap;
-        }
-
-        .btn {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 8px;
-            padding: 14px 28px;
-            border-radius: 10px;
-            font-size: 15px;
-            font-weight: 700;
-            text-decoration: none;
-            transition: all 0.2s ease;
-            cursor: pointer;
-        }
-
-        .btn-primary {
-            background-color: var(--primary);
-            color: #ffffff;
-            box-shadow: 0 4px 14px 0 rgba(15, 118, 110, 0.39);
-        }
-
-        .btn-primary:hover {
-            background-color: var(--primary-hover);
-            transform: translateY(-2px);
-        }
-
-        .btn-outline {
-            background-color: var(--card-bg);
-            color: var(--dark);
-            border: 1px solid var(--border);
-            box-shadow: var(--shadow-sm);
-        }
-
-        .btn-outline:hover {
-            border-color: var(--primary);
-            color: var(--primary);
-            transform: translateY(-2px);
-        }
-
-        /* Showcase Metrics */
-        .stats-strip {
-            display: flex;
-            justify-content: center;
-            gap: 36px;
-            flex-wrap: wrap;
-            margin-top: 60px;
-            padding-top: 40px;
-            border-top: 1px solid var(--border);
-        }
-
-        .stat-item {
-            text-align: center;
-        }
-
-        .stat-value {
-            font-size: 26px;
-            font-weight: 800;
-            color: var(--dark);
-        }
-
-        .stat-label {
-            font-size: 13px;
-            color: var(--text-muted);
-            font-weight: 500;
-        }
-
-        /* Features Section */
-        .section-wrapper {
-            max-width: 1140px;
-            margin: 0 auto;
-            padding: 70px 24px;
-        }
-
-        .section-header {
-            text-align: center;
-            margin-bottom: 50px;
-        }
-
-        .section-header h2 {
-            font-size: 32px;
-            font-weight: 800;
-            color: var(--dark);
-            letter-spacing: -0.6px;
-            margin-bottom: 10px;
-        }
-
-        .section-header p {
-            font-size: 16px;
-            color: var(--text-muted);
-            max-width: 580px;
-            margin: 0 auto;
-        }
-
-        .features-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-            gap: 24px;
-        }
-
-        .card {
-            background-color: var(--card-bg);
-            border: 1px solid var(--border);
-            border-radius: 14px;
-            padding: 30px;
-            box-shadow: var(--shadow-sm);
-            transition: all 0.25s ease;
-        }
-
-        .card:hover {
-            transform: translateY(-4px);
-            box-shadow: var(--shadow-xl);
-            border-color: rgba(15, 118, 110, 0.3);
-        }
-
-        .card-icon {
-            width: 48px;
-            height: 48px;
-            border-radius: 10px;
-            background-color: var(--primary-light);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 22px;
             margin-bottom: 20px;
-        }
-
-        .card h3 {
-            font-size: 18px;
-            font-weight: 700;
-            color: var(--dark);
-            margin-bottom: 10px;
-        }
-
-        .card p {
-            font-size: 14px;
-            color: var(--text-muted);
-            line-height: 1.6;
-        }
-
-        /* Architecture Banner */
-        .arch-banner {
-            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
-            border-radius: 16px;
-            padding: 44px 36px;
-            color: #ffffff;
-            margin-top: 30px;
             display: flex;
-            flex-direction: column;
-            gap: 16px;
+            align-items: center;
+            gap: 12px;
+            color: #E0E7FF;
+            border-bottom: 1px solid var(--card-border);
+            padding-bottom: 12px;
         }
 
-        .arch-banner h3 {
-            font-size: 22px;
+        /* Table Styling */
+        .table-responsive {
+            overflow-x: auto;
+            margin: 20px 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.95rem;
+        }
+
+        th, td {
+            padding: 12px 16px;
+            text-align: left;
+            border-bottom: 1px solid rgba(255,255,255,0.06);
+        }
+
+        th {
+            background: rgba(79, 70, 229, 0.15);
+            color: #A5B4FC;
             font-weight: 700;
-            color: #38bdf8;
-        }
-
-        .arch-banner p {
-            color: #cbd5e1;
-            font-size: 15px;
-            max-width: 800px;
-        }
-
-        .arch-tags {
-            display: flex;
-            gap: 10px;
-            flex-wrap: wrap;
-            margin-top: 8px;
-        }
-
-        .arch-tag {
-            background: rgba(255, 255, 255, 0.1);
-            padding: 6px 14px;
             border-radius: 6px;
-            font-size: 12px;
-            font-weight: 600;
-            color: #f1f5f9;
+        }
+
+        tr:hover td {
+            background: rgba(255,255,255,0.02);
+        }
+
+        .code-tag {
+            background: rgba(79, 70, 229, 0.25);
+            color: #818CF8;
+            padding: 4px 8px;
+            border-radius: 6px;
+            font-family: monospace;
+            font-size: 1rem;
+            font-weight: 700;
+        }
+
+        .sin-tag {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: #38BDF8;
+        }
+
+        /* Steps */
+        .step-list {
+            list-style: none;
+            counter-reset: steps-counter;
+        }
+
+        .step-item {
+            position: relative;
+            padding-left: 54px;
+            margin-bottom: 24px;
+        }
+
+        .step-item::before {
+            counter-increment: steps-counter;
+            content: counter(steps-counter);
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 38px;
+            height: 38px;
+            background: linear-gradient(135deg, #4F46E5, #6366F1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            color: #fff;
+            box-shadow: 0 4px 12px rgba(79, 70, 229, 0.4);
+        }
+
+        .step-item h4 {
+            font-size: 1.15rem;
+            margin-bottom: 4px;
+            color: #F1F5F9;
+        }
+
+        .step-item p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        /* Feature grid cards */
+        .sub-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .sub-card {
+            background: rgba(15, 23, 42, 0.6);
+            border: 1px solid var(--card-border);
+            border-radius: 12px;
+            padding: 20px;
+        }
+
+        .sub-card h4 {
+            color: #38BDF8;
+            margin-bottom: 8px;
+            font-size: 1.1rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .sub-card p {
+            font-size: 0.9rem;
+            color: var(--text-muted);
         }
 
         /* Footer */
         footer {
-            background-color: var(--card-bg);
-            border-top: 1px solid var(--border);
-            padding: 40px 8% 30px;
-            margin-top: 80px;
-        }
-
-        .footer-inner {
-            max-width: 1140px;
-            margin: 0 auto;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 20px;
-        }
-
-        .footer-brand {
-            font-weight: 700;
-            font-size: 16px;
-            color: var(--dark);
-        }
-
-        .footer-links {
-            display: flex;
-            gap: 24px;
-            align-items: center;
-        }
-
-        .footer-links a {
-            font-size: 14px;
-            color: var(--text-muted);
-            text-decoration: none;
-            transition: color 0.2s ease;
-        }
-
-        .footer-links a:hover {
-            color: var(--primary);
-        }
-
-        .footer-bottom {
-            max-width: 1140px;
-            margin: 24px auto 0;
-            padding-top: 20px;
-            border-top: 1px solid var(--border);
+            margin-top: 60px;
+            padding: 30px 0 50px;
+            border-top: 1px solid var(--card-border);
             text-align: center;
-            font-size: 13px;
             color: var(--text-muted);
+            font-size: 0.9rem;
         }
 
-        @media (max-width: 768px) {
-            nav {
-                padding: 16px 20px;
-            }
-            .hero {
-                padding: 60px 20px 40px;
-            }
-            .footer-inner {
-                flex-direction: column;
-                text-align: center;
-            }
+        footer a {
+            color: #818CF8;
+            text-decoration: none;
         }
     </style>
 </head>
 <body>
 
-    <!-- Header Navigation -->
-    <nav>
-        <a href="#" class="brand-logo">
-            <span class="badge-flag">🇱🇰</span>
-            <span>CeylonSteps</span>
-        </a>
-        <div class="nav-actions">
-            <a href="#features">Features</a>
-            <a href="privacy.html">Privacy Policy</a>
-            <a href="https://github.com/dinushlakmal/CeylonSteps" target="_blank" class="btn-nav">GitHub</a>
-        </div>
-    </nav>
-
-    <!-- Hero Content -->
-    <section class="hero">
-        <div class="pill-tag">
-            <span>✨</span> Offline-First • Zero Cloud Server Costs
-        </div>
-        <h1>Map & Relive Your Journeys Across <span>Sri Lanka</span></h1>
-        <p>A privacy-focused Android travel companion inspired by Polarsteps. Plot animated trail routes, pin memories with 3D photo markers, explore 100+ curated island spots, and sync directly to your private Google Drive.</p>
-        
-        <div class="hero-cta">
-            <a href="https://github.com/dinushlakmal/CeylonSteps" target="_blank" class="btn btn-primary">
-                Explore on GitHub
+    <div class="container">
+        <!-- Navigation -->
+        <nav>
+            <a href="index.html" class="logo">
+                <div class="logo-badge">⌨️</div>
+                <span>Slashboard</span>
             </a>
-            <a href="privacy.html" class="btn btn-outline">
-                Privacy & Data Security
-            </a>
+            <div class="nav-links">
+                <a href="index.html">ගොඩබෑම (Landing)</a>
+                <a href="home.html" class="active">විශේෂාංග (Home)</a>
+                <a href="privacy.html">පෞද්ගලිකත්වය (Privacy)</a>
+                <a href="terms.html">කොන්දේසි (Terms)</a>
+            </div>
+        </nav>
+
+        <!-- Header -->
+        <div class="header-section">
+            <h1>Slashboard විශේෂාංග සහ භාවිත උපදෙස්</h1>
+            <p>Android සඳහා නිර්මාණය කරන ලද වේගවත්ම සහ පූර්ණ ආරක්ෂිත සිංහල යතුරුපුවරුව</p>
         </div>
 
-        <div class="stats-strip">
-            <div class="stat-item">
-                <div class="stat-value">100%</div>
-                <div class="stat-label">Offline Accessible</div>
-            </div>
-            <div class="stat-item">
-                <div class="stat-value">9 / 9</div>
-                <div class="stat-label">Provinces Covered</div>
-            </div>
-            <div class="stat-item">
-                <div class="stat-value">100+</div>
-                <div class="stat-label">Curated Destinations</div>
-            </div>
-            <div class="stat-item">
-                <div class="stat-value">$0</div>
-                <div class="stat-label">Server Infrastructure Cost</div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Feature Grid -->
-    <section class="section-wrapper" id="features">
-        <div class="section-header">
-            <h2>Built for True Island Explorers</h2>
-            <p>Engineered to work seamlessly whether you are climbing Knuckles ranges or unwinding along the southern coastline.</p>
-        </div>
-
-        <div class="features-grid">
-            <div class="card">
-                <div class="card-icon">🗺️</div>
-                <h3>Offline OpenStreetMap Engine</h3>
-                <p>Tile caching architecture via osmdroid ensures high-resolution terrain, road paths, and trail maps load with zero active cellular signal.</p>
-            </div>
-
-            <div class="card">
-                <div class="card-icon">📍</div>
-                <h3>3D Photo Pins & Glowing Trails</h3>
-                <p>Turn raw GPS coordinates into vivid travel journeys. View stops anchored with realistic 3D photo markers linked by animated route lines.</p>
-            </div>
-
-            <div class="card">
-                <div class="card-icon">☁️</div>
-                <h3>Private Google Drive Sync</h3>
-                <p>Backup all travel logs, SQLite databases, and photos safely to your hidden Google Drive AppData space with zero third-party data collection.</p>
-            </div>
-
-            <div class="card">
-                <div class="card-icon">⏱️</div>
-                <h3>Multi-Stop Timeline & Journal</h3>
-                <p>Log departure marks, scenic viewpoints, meals, and stays with automatic live distance and time tracking from your home base.</p>
-            </div>
-
-            <div class="card">
-                <div class="card-icon">🏛️</div>
-                <h3>100+ Pre-Seeded Lanka Gems</h3>
-                <p>Built-in travel directory of waterfalls, heritage ruins, surf spots, and peaks organized by province with one-tap routing.</p>
-            </div>
-
-            <div class="card">
-                <div class="card-icon">📅</div>
-                <h3>Visual Trip Calendar</h3>
-                <p>Organize completed travels and plan upcoming adventures chronologically with month-by-month itinerary previews.</p>
+        <!-- How to Enable Section -->
+        <div class="section-card">
+            <h2 class="section-title">🚀 යතුරුපුවරුව ක්‍රියාත්මක කරගන්නා ආකාරය (Quick Setup)</h2>
+            <div class="step-list">
+                <div class="step-item">
+                    <h4>Slashboard ඇප් එක විවෘත කරන්න</h4>
+                    <p>ඔබගේ දුරකථනයේ ඇති <strong>Slashboard</strong> යෙදුම විවෘත කරන්න.</p>
+                </div>
+                <div class="step-item">
+                    <h4>Enable Slashboard තට්ටු කරන්න</h4>
+                    <p>Android On-Screen Keyboard සැකසුම් වෙත ගොස් <strong>slashboard Sinhala</strong> සක්‍රිය (Turn ON) කරන්න.</p>
+                </div>
+                <div class="step-item">
+                    <h4>Select Active Keyboard තෝරන්න</h4>
+                    <p>යෙදුමට ආපසු පැමිණ <strong>Select active keyboard</strong> තට්ටු කර <strong>slashboard Sinhala</strong> පෙරනිමි යතුරුපුවරුව ලෙස තෝරන්න.</p>
+                </div>
             </div>
         </div>
 
-        <!-- Architecture Summary -->
-        <div class="arch-banner">
-            <h3>🛡️ Privacy-by-Design Architecture</h3>
-            <p>CeylonSteps runs entirely on-device using local SQLite (Room DB) and Google OAuth2 AppData storage. Your GPS data and personal photos never touch third-party servers.</p>
-            <div class="arch-tags">
-                <span class="arch-tag">Kotlin</span>
-                <span class="arch-tag">osmdroid</span>
-                <span class="arch-tag">Room SQLite</span>
-                <span class="arch-tag">Google Drive REST API</span>
-                <span class="arch-tag">Material Design 3</span>
+        <!-- 3 Modes Section -->
+        <div class="section-card">
+            <h2 class="section-title">⌨️ යතුරුකරණ ක්‍රම 3 (Typing Modes)</h2>
+            <div class="sub-grid">
+                <div class="sub-card">
+                    <h4>✨ Smart Phonetic (සිංග්ලිෂ්)</h4>
+                    <p>ඉංග්‍රීසි අකුරුවලින් සිංහල ශබ්දය ටයිප් කළ විට (උදා: <code>ammaa</code> ➔ <strong>අම්මා</strong>) ස්වයංක්‍රීයව පරිවර්තනය වේ.</p>
+                </div>
+                <div class="sub-card">
+                    <h4>🔤 Phonetic (ශබ්දානුකූල)</h4>
+                    <p>සම්මත ඍජු ශබ්දානුකූල පරිවර්තන ක්‍රමය. සංකීර්ණ වචන වඩාත් නිරවද්‍යව ලිවීමට සහාය වේ.</p>
+                </div>
+                <div class="sub-card">
+                    <h4>🇱🇰 Wijesekara (විජේසේකර)</h4>
+                    <p>ශ්‍රී ලංකා ජාතික SLS විජේසේකර යතුරු ආකෘතිය. රකාරාංශය, යංශය, ඇ-ඈ පිළි ආදිය පහසුවෙන් ටයිප් කළ හැක.</p>
+                </div>
             </div>
         </div>
-    </section>
 
-    <!-- Footer -->
-    <footer>
-        <div class="footer-inner">
-            <div class="footer-brand">
-                🇱🇰 CeylonSteps
+        <!-- Singlish Rules Guide -->
+        <div class="section-card">
+            <h2 class="section-title">📖 Singlish අකුරු යතුරුකරණ නීති (Typing Guide)</h2>
+
+            <h3 style="color: #A5B4FC; margin: 16px 0 8px;">1. ස්වර අක්ෂර (Vowels)</h3>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ඉංග්‍රීසි</th>
+                            <th>සිංහල</th>
+                            <th>ඉංග්‍රීසි</th>
+                            <th>සිංහල</th>
+                            <th>ඉංග්‍රීසි</th>
+                            <th>සිංහල</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><span class="code-tag">a</span></td><td><span class="sin-tag">අ</span></td>
+                            <td><span class="code-tag">aa</span></td><td><span class="sin-tag">ආ</span></td>
+                            <td><span class="code-tag">A / ae</span></td><td><span class="sin-tag">ඇ</span></td>
+                        </tr>
+                        <tr>
+                            <td><span class="code-tag">Aa / AA</span></td><td><span class="sin-tag">ඈ</span></td>
+                            <td><span class="code-tag">i</span></td><td><span class="sin-tag">ඉ</span></td>
+                            <td><span class="code-tag">ii</span></td><td><span class="sin-tag">ඊ</span></td>
+                        </tr>
+                        <tr>
+                            <td><span class="code-tag">u</span></td><td><span class="sin-tag">උ</span></td>
+                            <td><span class="code-tag">uu</span></td><td><span class="sin-tag">ඌ</span></td>
+                            <td><span class="code-tag">R</span></td><td><span class="sin-tag">ඍ</span></td>
+                        </tr>
+                        <tr>
+                            <td><span class="code-tag">e</span></td><td><span class="sin-tag">එ</span></td>
+                            <td><span class="code-tag">ee</span></td><td><span class="sin-tag">ඒ</span></td>
+                            <td><span class="code-tag">ai</span></td><td><span class="sin-tag">ඓ</span></td>
+                        </tr>
+                        <tr>
+                            <td><span class="code-tag">o</span></td><td><span class="sin-tag">ඔ</span></td>
+                            <td><span class="code-tag">oo</span></td><td><span class="sin-tag">ඕ</span></td>
+                            <td><span class="code-tag">au / ou</span></td><td><span class="sin-tag">ඖ</span></td>
+                        </tr>
+                    </tbody>
+                </table>
             </div>
-            <div class="footer-links">
-                <a href="#features">Features</a>
-                <a href="https://github.com/dinushlakmal/CeylonSteps" target="_blank">Source Code</a>
-                <a href="privacy.html">Privacy Policy</a>
-                <a href="privacy.html#terms">Terms of Service</a>
+
+            <h3 style="color: #A5B4FC; margin: 24px 0 8px;">2. මහාප්‍රාණ සහ සඤ්ඤක අක්ෂර</h3>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>වර්ගය</th>
+                            <th>යතුරුකරණය (Singlish Key)</th>
+                            <th>ප්‍රතිඵලය (Result)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>මහාප්‍රාණ</td><td><span class="code-tag">kha</span>, <span class="code-tag">gha</span>, <span class="code-tag">chha</span>, <span class="code-tag">pha</span>, <span class="code-tag">bha</span></td><td><span class="sin-tag">ඛ, ඝ, ඡ, ඵ, භ</span></td></tr>
+                        <tr><td>මූර්ධජ</td><td><span class="code-tag">Ta</span>, <span class="code-tag">Da</span>, <span class="code-tag">Na</span>, <span class="code-tag">La</span>, <span class="code-tag">Sha</span></td><td><span class="sin-tag">ඨ, ඪ, ණ, ළ, ෂ</span></td></tr>
+                        <tr><td>සඤ්ඤක</td><td><span class="code-tag">zga</span> (ඟ), <span class="code-tag">zda</span> (ඬ), <span class="code-tag">zdha/zqa</span> (ඳ), <span class="code-tag">Ba/mba</span> (ඹ)</td><td><span class="sin-tag">ඟ, ඬ, ඳ, ඹ</span></td></tr>
+                        <tr><td>යංශය / රකාරාංශය</td><td><span class="code-tag">kya</span> ➔ ක්‍ය, <span class="code-tag">kra</span> ➔ ක්‍ර</td><td><span class="sin-tag">ක්‍ය, ක්‍ර</span></td></tr>
+                    </tbody>
+                </table>
             </div>
         </div>
-        <div class="footer-bottom">
-            &copy; 2026 CeylonSteps by Dinush Lakmal. Built for Sri Lankan travel enthusiasts.
+
+        <!-- Special Features -->
+        <div class="section-card">
+            <h2 class="section-title">🌟 අමතර පහසුකම් (Additional Tools)</h2>
+            <div class="sub-grid">
+                <div class="sub-card">
+                    <h4>🌐 In-Keyboard Translator</h4>
+                    <p>සිංහල ⇄ ඉංග්‍රීසි ක්ෂණික පරිවර්තනය සහ නිතර භාවිතා වන Quick Phrases එකවර යැවීම.</p>
+                </div>
+                <div class="sub-card">
+                    <h4>📋 Clipboard Manager</h4>
+                    <p>Copy කරගත් වැකි ඉතිහාසය, නිතර අවශ්‍ය වැකි Pin කර තබා ගැනීමේ හැකියාව.</p>
+                </div>
+                <div class="sub-card">
+                    <h4>😀 Rich Emoji Board</h4>
+                    <p>WhatsApp සම්මත Categories සහ ශ්‍රී ලංකා ධජය (🇱🇰) සහිත පහසු Emoji තේරීම.</p>
+                </div>
+                <div class="sub-card">
+                    <h4>🔒 Zero Data Collection</h4>
+                    <p>කිසිදු සේවාදායකයකට (Servers) තොරතුරු යැවීමක් සිදු නොවන 100% On-Device ආරක්ෂාව.</p>
+                </div>
+            </div>
         </div>
-    </footer>
+
+        <!-- Footer -->
+        <footer>
+            <p>© 2026 Slashboard Sinhala Keyboard. Crafted by <strong>Dinush Lakmal</strong>.</p>
+            <p style="margin-top: 8px;">
+                <a href="index.html">Landing Page</a> • 
+                <a href="privacy.html">Privacy Policy</a> • 
+                <a href="terms.html">Terms of Service</a>
+            </p>
+        </footer>
+    </div>
 
 </body>
 </html>
