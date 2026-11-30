@@ -1,17 +1,17 @@
 # 🇱🇰 Slashboard Sinhala Keyboard & Slashboard Windows (ස්ලෑෂ්බෝඩ් සිංහල යතුරුපුවරුව)
 
-[![Latest Release](https://img.shields.io/badge/Release-v4.2.6-indigo?style=for-the-badge&logo=android)](https://github.com/dinushlakmal/Slashboard-sinhala-Keyboard/releases)
+[![Latest Release](https://img.shields.io/badge/Release-v4.2.7-indigo?style=for-the-badge&logo=android)](https://github.com/dinushlakmal/Slashboard-sinhala-Keyboard/releases)
 [![Build & Test](https://img.shields.io/badge/Build-Passing-emerald?style=for-the-badge&logo=githubactions)](https://github.com/dinushlakmal/Slashboard-sinhala-Keyboard/actions)
 [![Google Play Ready](https://img.shields.io/badge/Google%20Play-Target%20SDK%2036-brightgreen?style=for-the-badge&logo=googleplay)](https://play.google.com/store/apps/details?id=com.slashbord)
 [![Offline & Private](https://img.shields.io/badge/Privacy-100%25%20On--Device-blue?style=for-the-badge&logo=shield)](https://dinushlakmal.github.io/Slashboard-sinhala-Keyboard/privacy.html)
 [![Slashboard Windows](https://img.shields.io/badge/Windows-PC%20Edition-0078D6?style=for-the-badge&logo=windows)](https://dinushlakmal.github.io/Slashboard-sinhala-Keyboard/)
 [![Facebook](https://img.shields.io/badge/Facebook-Follow-1877F2?style=for-the-badge&logo=facebook)](https://www.facebook.com/profile.php?id=61593856756750)
 
-Slashboard යනු Android සහ Windows PC උපාංග සඳහා විශේෂයෙන් නිර්මාණය කරන ලද, 100% On-Device සහ ආරක්ෂිත (Offline & Private) ස්වදේශික සිංහල යතුරුපුවරු යෙදුමකි (Native Sinhala & Singlish IME for Android & Windows).
+Slashboard යනු Android සහ Windows PC උපාංග සඳහා විශේෂයෙන් නිර්මාණය කරන ලද, 100% On-Device සහ ආරක්ෂිත (Offline & Private) ස්වදේශික සිංහල, දෙමළ (Tanglish / தமிழ்) සහ ඉංග්‍රීසි යතුරුපුවරු යෙදුමකි (Native Sinhala, Tamil & English IME for Android & Windows).
 **Developed By Dinush Lakmal | Slash Studios**
 
 ### 🔗 ප්‍රයෝජනවත් සබැඳි (Quick Links):
-- 📥 **Direct Download APK & AAB (v4.2.6):** [GitHub Releases](https://github.com/dinushlakmal/Slashboard-sinhala-Keyboard/releases)
+- 📥 **Direct Download APK & AAB (v4.2.7):** [GitHub Releases](https://github.com/dinushlakmal/Slashboard-sinhala-Keyboard/releases)
 - 🖥️ **Slashboard Windows (PC Edition):** [Slashboard Windows Hub](https://dinushlakmal.github.io/Slashboard-sinhala-Keyboard/)
 - 🌐 **නිල වෙබ් අඩවිය (Official Website):** [https://dinushlakmal.github.io/Slashboard-sinhala-Keyboard/](https://dinushlakmal.github.io/Slashboard-sinhala-Keyboard/)
 - 📘 **නිල Facebook පිටුව:** [Slashboard Facebook](https://www.facebook.com/profile.php?id=61593856756750)
@@ -20,14 +20,13 @@ Slashboard යනු Android සහ Windows PC උපාංග සඳහා ව�
 
 ---
 
-## 🌟 ප්‍රධාන විශේෂාංග (Key Features - v4.2.6)
+## 🌟 ප්‍රධාන විශේෂාංග (Key Features - v4.2.7)
 
-### 0. ⚡ v4.2.6 නවතම යාවත්කාලීන (What's New in v4.2.6)
-- **Slashboard Windows (PC Edition):** Windows පරිගණක සඳහා විශේෂයෙන් සාදන ලද Slashboard Windows යතුරුකරණ සහ ටයිපිං සහායකය (PC Companion) නිල වශයෙන් එක් කර ඇත.
-- **Direct Privacy Policy URL (`privacy.html`):** යෙදුම තුළ සහ නිල වෙබ් අඩවියේ Google Play ප්‍රමිතීන්ට අනුකූලව Privacy Policy පිටුව සෘජුවම සම්බන්ධ කර ඇත.
-- **Smart Wallet Delete & Sync Fix:** මුදල් පොතේ (Smart Wallet) එකතු කළ ආදායම් සහ වියදම් සටහන් පහසුවෙන් මකා දැමිය හැකි වන සේ සහ බැලන්ස් එක ක්ෂණිකව යාවත්කාලීන වන සේ නිවැරදි කර ඇත.
-- **Default OFF Recent Suggestions:** Recent Suggestions පෙරනිමියෙන් OFF කර ඇති අතර අවශ්‍ය විට Settings වෙතින් සක්‍රීය කරගත හැක.
-- **Expanded WhatsApp Emojis & 1s Splash Animation:** WhatsApp ඉමෝජි එකතුව පුළුල් කර ඇති අතර ඇප් එකට නැවත පැමිණීමේදී පෙන්වන Loading Animation එක තත්පර 1කට සීමා කර ඇත.
+### 0. ⚡ v4.2.7 නවතම යාවත්කාලීන (What's New in v4.2.7)
+- **Tamil Phonetic (Tanglish / தமிழ்) Engine:** දෙමළ භාෂාවේ contextual `n` (`ந` / `ன`), nasal clusters (`ng`, `nj`, `nd`, `nt`, `mb`), retroflex (`zh` → `ழ`, `L` → `ள`, `R` → `ற`, `N` → `ண`), `ksh`/`sri`, ස්වර ලකුණු, Pulli (`்`), QWERTY Tamil keycap previews සහ quick shortcuts සහිත සම්පූර්ණ Tanglish ටයිපින් එන්ජිම.
+- **Multi-Select Active Keyboard Layouts:** `Settings → Language & Typing Mode` හිදී **Singlish**, **Phonetic**, **Wijesekara**, **Tamil (Tanglish)** සහ **English** අතුරින් කැමති layouts කිහිපයක් එකවර සක්‍රීය කර තබා ගැනීම.
+- **Smooth Animated Layout & Badge Switching:** `සිං`, `ශබ්`, `විජේ`, `தமிழ்`, `EN` badges සහ layout අතර ප්‍රමාදයකින් තොරව සුමට animated මාරුවීම.
+- **Slashboard Windows (PC Edition) & Play Store Ready:** Slashboard Windows PC අනුකූලතාව, Smart Wallet delete sync නිවැරදි කිරීම, සහ Google Play Store release (`versionCode 53`, `Target SDK 36`) සූදානම.
 
 ### 1. ⚡ Zero-Lag High Performance Typing Engine
 - **Ultra Smooth Response**: යතුරු එබීමේදී ක්ෂණික ප්‍රතිචාරය (Instant 0-latency input) ලබාදීම සඳහා බරැති පසුබිම් animations ඉවත් කර සකසා ඇත.
@@ -36,10 +35,13 @@ Slashboard යනු Android සහ Windows PC උපාංග සඳහා ව�
 
 ---
 
-### 2. ⌨️ යතුරුකරණ ක්‍රම (Typing Modes)
-- **Smart Phonetic (සිංග්ලිෂ්)**: ඉංග්‍රීසි අකුරුවලින් සිංහල ශබ්ද ලියන විට ස්වයංක්‍රීයව නිවැරදි සිංහල අකුරු බවට පරිවර්තනය වේ (උදා: `ammaa` ➔ `අම්මා`, `oyaata` ➔ `ඔයාට`).
-- **Phonetic (ශබ්දානුකූල)**: සම්මත ශබ්දානුකූල සිංග්ලිෂ් පරිවර්තනය.
-- **Wijesekara (විජේසේකර)**: සම්මත රාජ්‍ය විජේසේකර ලේඅවුට් එකෙන් පහසුවෙන් යතුරු ලියනය කිරීමේ පහසුකම.
+### 2. ⌨️ යතුරුකරණ ක්‍රම (Typing Modes — 5 Layouts)
+- **Smart Phonetic (සිංග්ලිෂ් - `සිං`)**: ඉංග්‍රීසි අකුරුවලින් සිංහල ශබ්ද ලියන විට ස්වයංක්‍රීයව නිවැරදි සිංහල අකුරු බවට පරිවර්තනය වේ (උදා: `ammaa` ➔ `අම්මා`, `oyaata` ➔ `ඔයාට`).
+- **Phonetic (ශබ්දානුකූල - `ශබ්`)**: සම්මත ශබ්දානුකූල සිංග්ලිෂ් පරිවර්තනය.
+- **Wijesekara (විජේසේකර - `විජේ`)**: සම්මත රාජ්‍ය විජේසේකර ලේඅවුට් එකෙන් පහසුවෙන් යතුරු ලියනය කිරීමේ පහසුකම.
+- **Tamil - Tanglish (தமிழ் - `தமிழ்`)**: ඉංග්‍රීසි අකුරුවලින් දෙමළ ශබ්ද ටයිප් කරන විට නිවැරදි දෙමළ යුනිකෝඩ් බවට පත් කරන ස්මාර්ට් Tanglish ක්‍රමය (උදා: `vanakkam` ➔ `வணக்கம்`, `thamizh` ➔ `தமிழ்`).
+- **English (`EN`)**: සම්මත QWERTY ඉංග්‍රීසි යතුරුපුවරුව.
+- **Multi-Layout Mode Switcher**: Globe / Language Toggle බොත්තම මඟින් Settings හි තෝරාගත් layouts අතර පමණක් ක්ෂණිකව මාරු විය හැක.
 
 ---
 
@@ -106,6 +108,15 @@ Slashboard යනු Android සහ Windows PC උපාංග සඳහා ව�
 - `kya` ➔ ක්‍ය (යංශය)
 - `kra` ➔ ක්‍ර (රකාරාංශය)
 
+#### 🇮🇳🇱🇰 Tanglish (Tamil Phonetic) යතුරුකරණ නීති (Tamil Typing Guide)
+| වර්ගය (Rule) | ඉංග්‍රීසි ආදානය (Input) | දෙමළ අකුර / උදාහරණය (Tamil Output) |
+| :--- | :--- | :--- |
+| **Contextual `n`** | මුලදී `n` / මැද-අගදී `n` | `nandri` ➔ `நன்றி` (`ந`), `avan` ➔ `அவன்` (`ன`) |
+| **Nasal Clusters** | `ng`, `nj`, `nd`/`ndh`/`nth`, `nD`, `nt`, `mb`/`mp` | `singam` ➔ `சிங்கம்`, `konjam` ➔ `கொஞ்சம்`, `sontham` ➔ `சொந்தம்` |
+| **Retroflex & Specials** | `zh`, `L`, `R`, `N`, `ksh`, `sri`/`shri` | `thamizh` ➔ `தமிழ்`, `vaLavu` ➔ `வளவு`, `kaN` ➔ `கண்`, `shri` ➔ `ஸ்ரீ` |
+| **Vowels & Matras** | `a, aa/A, i, ii/ee, u, uu/oo, e, E/ea, ai, o, O/oa, au/ou` | `kaa` ➔ `கா`, `ki` ➔ `கி`, `kai` ➔ `கை`, `ko` ➔ `கொ`, `k` ➔ `க்` (`்` Pulli) |
+| **Quick Shortcuts** | `vanakkam`, `nandri`, `amma`, `appa`, `epdi`, `thx`, `gm` | `வணக்கம்`, `நன்றி`, `அம்மா`, `அப்பா`, `எப்படி`, `காலை வணக்கம்` |
+
 ---
 
 ### 4. 🎙️ වැඩිදියුණු කළ හඬ යතුරුකරණය (Enhanced Voice Typing)
@@ -135,28 +146,28 @@ Slashboard යනු Android සහ Windows PC උපාංග සඳහා ව�
 
 ---
 
-### 7. 📋 ස්මාර්ට් පසුරු පුවරුව (Smart Clipboard Manager)
+### 8. 📋 ස්මාර්ට් පසුරු පුවරුව (Smart Clipboard Manager)
 - පිටපත් කරන ලද (Copied) වැකි සහ වචන ඉතිහාසය ආරක්ෂිතව දුරකථනයේ පමණක් තබා ගනී.
 - **Pin Items**: නිතර අවශ්‍ය වන ලිපින, දුරකථන අංක, වැදගත් සටහන් Pin කර තබා ගැනීම.
 - තනි තට්ටුවකින් (Single tap) පිටපත් කර කෙලින්ම Input field එකට ඇතුළත් කිරීමේ හැකියාව.
 
 ---
 
-### 8. 😀 WhatsApp / iOS විලාසයේ Emoji පුවරුව
+### 9. 😀 WhatsApp / iOS විලාසයේ Emoji පුවරුව
 - WhatsApp සම්මත කාණ්ඩ අනුපිළිවෙල (Smileys & Emotion, People, Animals & Nature, Food & Drink, Travel & Places, Activities, Objects, Symbols, Flags).
 - **ශ්‍රී ලංකා ධජය (🇱🇰)**: Flags කාණ්ඩයේ සහ නිතර භාවිතා වන ලැයිස්තුවේ මුලින්ම දිස්වේ.
-- Emoji සෙවීම (Sinhala සහ English දෙබසින්ම Emoji Search කිරීමේ හැකියාව).
+- Emoji සෙවීම (Sinhala, Tamil සහ English යන භාෂා වලින් Emoji Search කිරීමේ හැකියාව).
 
 ---
 
-### 9. 🎨 Font Studio සහ Themes Customization
+### 10. 🎨 Font Studio සහ Themes Customization
 - **FM ⇄ Unicode Font Converter**: පැරණි FM ෆොන්ට් (FM-Abhaya ආදී) යුනිකෝඩ් බවට සහ යුනිකෝඩ් FM බවට ක්ෂණිකව පරිවර්තනය කිරීම.
 - **Custom Theme Studio**: පසුබිම් පින්තූර (Custom Wallpapers), වර්ණ සංයෝජන සහ Neon මාදිලි සමඟින් තමාගේම කීබෝඩ් තේමාවක් නිර්මාණය කිරීම.
 - **Smart Zwj Ligature Bar**: ර්‍ය, ප්‍ර, ක්‍ර, ත්‍ර, න්ද, න්ධ, ණ්ඩ, ක්ෂ ආදී සංයුක්ත අක්ෂර තනි ක්ලික් එකකින් ලබාගැනීම.
 
 ---
 
-### 10. 🔒 පුද්ගලිකත්වය සහ Google Play Store අනුකූලතාවය (Play Store Policy Compliance)
+### 11. 🔒 පුද්ගලිකත්වය සහ Google Play Store අනුකූලතාවය (Play Store Policy Compliance)
 - **100% On-Device Typing**: ඔබ ටයිප් කරන කිසිදු පාඨයක්, මුරපදයක් (Passwords) හෝ පෞද්ගලික තොරතුරක් කිසිදු Server එකකට යැවීමක් සිදු නොවේ (Zero Keystroke Logging).
 - **Target SDK 36**: Google Play හි නවතම Android 15/16 මාර්ගෝපදේශ සහ ආරක්ෂණ ප්‍රමිතීන්ට 100% ක් අනුකූල වේ.
 - **Safe Updates Policy**: යෙදුමේ යාවත්කාලීන කිරීම් නිල Google Play Store හරහා පමණක් ආරක්ෂිතව සිදු කෙරේ (No unauthorized APK sideloading).

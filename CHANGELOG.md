@@ -4,6 +4,21 @@ All notable changes to **Slashboard Sinhala Keyboard (Android & Windows PC)** wi
 
 ---
 
+## [4.2.7] - 2026-11-30 (versionCode 53)
+
+### 🇮🇳🇱🇰 Tamil Phonetic (Tanglish / தமிழ்) Engine
+- **Full Tanglish Transliteration Engine (`TanglishTransliterator`):** Added accurate on-device Tamil phonetic typing supporting contextual `n` rules (word-initial `n` → `ந`, mid/end `n` → `ன`), nasal & conjunct clusters (`ng` → `ங்க`/`ங்`, `nj` → `ஞ்ச`/`ஞ்`, `nd`/`ndh`/`nth` → `ந்த`, `nD` → `ண்ட`, `nt` → `ன்ற`, `mb`/`mp` → `ம்ப`), retroflex & special characters (`zh` → `ழ`, `L` → `ள`, `R` → `ற`, `N` → `ண`, `ksh` → `க்ஷ`, `sri`/`shri` → `ஸ்ரீ`), full vowel signs/matras (`ா, ி, ீ, ு, ூ, ெ, ே, ை, ொ, ோ, ௌ`), and Pulli (`்`).
+- **Tamil QWERTY Keycap Previews, Shortcuts & Suggestions:** Displays Tamil character previews directly on QWERTY keys when Tanglish mode is active, along with quick Tamil shortcuts (`vanakkam` → `வணக்கம்`, `nandri` → `நன்றி`, `amma` → `அம்மா`, `appa` → `அப்பா`, `epdi`/`eppadi` → `எப்படி`, `thx` → `நன்றி`, `gm` → `காலை வணக்கம்`) and Tamil emoji/next-word suggestions.
+
+### 🎛️ Multi-Select Active Keyboard Layouts & Smooth Switching
+- **Customizable Layout Switcher (`Settings → Language & Typing Mode`):** Users can now enable or disable any combination of **Singlish (Smart Phonetic)**, **Phonetic**, **Wijesekara**, **Tamil (Tanglish)**, and **English**, cycling strictly through their chosen layouts via the language toggle.
+- **Smooth Animated Layout & Badge Transitions:** Upgraded `KeyboardPanel` and `SuggestionRail` with smooth animated layout switching and crisp mode badges (`සිං`, `ශබ්`, `විජේ`, `தமிழ்`, `EN`) without typing lag.
+
+### 🚀 Google Play Store Release Readiness (versionCode 53)
+- **Play Store Production Bump:** Incremented `versionCode` to `53` and `versionName` to `4.2.7` (`targetSdk 36`, `minSdk 26`), keeping 100% on-device offline typing, minified/resource-shrunk release AAB packaging, and Google Play policy compliance.
+
+---
+
 ## [4.2.6] - 2026-11-25 (versionCode 52)
 
 ### 🖥️ Slashboard Windows Integration (PC Edition)
