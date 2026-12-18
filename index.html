@@ -210,8 +210,8 @@
         header {
             position: sticky;
             top: 0;
-            z-index: 80;
-            background: rgba(5, 8, 17, 0.78);
+            z-index: 100;
+            background: rgba(5, 8, 17, 0.84);
             backdrop-filter: blur(20px);
             -webkit-backdrop-filter: blur(20px);
             border-bottom: 1px solid var(--border);
@@ -222,29 +222,31 @@
             display: flex;
             align-items: center;
             justify-content: space-between;
-            gap: 16px;
+            gap: 12px;
         }
 
         .brand {
             display: flex;
             align-items: center;
-            gap: 11px;
+            gap: 10px;
             text-decoration: none;
             color: var(--text);
             font-weight: 800;
-            font-size: 1.2rem;
+            font-size: 1.16rem;
             letter-spacing: -0.02em;
+            white-space: nowrap;
+            flex-shrink: 0;
         }
 
         .brand-mark {
-            width: 40px;
-            height: 40px;
+            width: 38px;
+            height: 38px;
             border-radius: 12px;
             background: linear-gradient(135deg, #0284c7, #10b981);
             display: grid;
             place-items: center;
             color: #fff;
-            font-size: 1.15rem;
+            font-size: 1.12rem;
             font-weight: 800;
             box-shadow: 0 8px 24px rgba(14, 165, 233, 0.35);
             flex-shrink: 0;
@@ -258,30 +260,46 @@
             color: var(--emerald);
             border: 1px solid rgba(52, 211, 153, 0.35);
             font-weight: 700;
+            white-space: nowrap;
+            flex-shrink: 0;
         }
 
         .nav-links {
             display: flex;
             align-items: center;
-            gap: 24px;
+            justify-content: center;
+            gap: 4px;
+            flex: 1;
+            min-width: 0;
         }
 
         .nav-links a {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
             color: var(--text-muted);
             text-decoration: none;
-            font-size: 0.92rem;
+            font-size: 0.85rem;
             font-weight: 600;
-            transition: color 0.2s ease;
+            line-height: 1.25;
+            padding: 7px 11px;
+            border-radius: 999px;
+            white-space: nowrap;
+            flex-shrink: 0;
+            transition: color 0.2s ease, background 0.2s ease, border-color 0.2s ease;
         }
 
         .nav-links a:hover {
-            color: var(--text);
+            color: #fff;
+            background: rgba(148, 163, 184, 0.12);
         }
 
         .nav-actions {
             display: flex;
             align-items: center;
-            gap: 10px;
+            gap: 8px;
+            flex-shrink: 0;
+            white-space: nowrap;
         }
 
         /* Language Switcher Pill */
@@ -292,6 +310,7 @@
             border-radius: 999px;
             background: rgba(15, 23, 42, 0.9);
             border: 1px solid var(--border);
+            flex-shrink: 0;
         }
 
         .lang-btn {
@@ -304,6 +323,7 @@
             padding: 6px 11px;
             border-radius: 999px;
             cursor: pointer;
+            white-space: nowrap;
             transition: all 0.22s ease;
         }
 
@@ -359,7 +379,7 @@
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            gap: 9px;
+            gap: 8px;
             padding: 13px 22px;
             border-radius: var(--radius-md);
             font-weight: 700;
@@ -369,6 +389,8 @@
             border: 1px solid transparent;
             transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.22s ease, background 0.22s ease, border-color 0.22s ease;
             font-family: inherit;
+            white-space: nowrap;
+            flex-shrink: 0;
         }
 
         .btn:active {
@@ -411,8 +433,8 @@
         }
 
         .btn-sm {
-            padding: 9px 15px;
-            font-size: 0.84rem;
+            padding: 8px 14px;
+            font-size: 0.83rem;
             border-radius: 11px;
         }
 
@@ -1211,6 +1233,15 @@
         }
 
         /* Responsive Breakpoints */
+        @media (max-width: 1120px) {
+            .nav-links {
+                display: none;
+            }
+            .menu-toggle {
+                display: inline-flex;
+            }
+        }
+
         @media (max-width: 960px) {
             .hero-grid,
             .spotlight-card,
@@ -1220,12 +1251,6 @@
             }
             .features-wrap {
                 grid-template-columns: repeat(2, 1fr);
-            }
-            .nav-links {
-                display: none;
-            }
-            .menu-toggle {
-                display: inline-flex;
             }
             .hero {
                 padding: 40px 0 32px;
@@ -1255,15 +1280,78 @@
             }
         }
 
-        /* Slash Studios All Apps Tab, Free Highlights & ScanCraft Home Spotlight */
+        /* Slash Studios All Apps Tab, App Switcher Bar & ScanCraft Home Spotlight */
         .nav-links a.nav-apps-tab {
             color: #ecfdf5;
-            background: linear-gradient(135deg, rgba(14, 165, 233, 0.22), rgba(16, 185, 129, 0.24));
+            padding: 7px 13px;
+            border-radius: 999px;
+            font-weight: 700;
+            background: linear-gradient(135deg, rgba(14, 165, 233, 0.24), rgba(16, 185, 129, 0.26));
             border: 1px solid rgba(52, 211, 153, 0.45);
         }
         .nav-links a.nav-apps-tab:hover {
-            background: linear-gradient(135deg, rgba(14, 165, 233, 0.34), rgba(16, 185, 129, 0.36));
+            background: linear-gradient(135deg, rgba(14, 165, 233, 0.36), rgba(16, 185, 129, 0.38));
             color: #fff;
+        }
+        .app-tabs-bar {
+            background: var(--surface-strong);
+            border-bottom: 1px solid var(--border);
+            padding: 10px 0;
+            position: sticky;
+            top: 68px;
+            z-index: 85;
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+        }
+        .app-tabs-scroll {
+            display: flex;
+            gap: 10px;
+            overflow-x: auto;
+            align-items: center;
+            justify-content: center;
+            scrollbar-width: none;
+            -webkit-overflow-scrolling: touch;
+        }
+        .app-tabs-scroll::-webkit-scrollbar {
+            display: none;
+        }
+        @media (max-width: 760px) {
+            .app-tabs-scroll {
+                justify-content: flex-start;
+            }
+        }
+        .app-tab-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            padding: 7px 14px;
+            border-radius: 999px;
+            background: rgba(15, 23, 42, 0.85);
+            color: var(--text-muted);
+            font-weight: 600;
+            text-decoration: none;
+            font-size: 0.85rem;
+            line-height: 1.25;
+            white-space: nowrap;
+            flex-shrink: 0;
+            border: 1px solid var(--border);
+            transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+        }
+        .app-tab-btn:hover {
+            color: #fff;
+            border-color: var(--border-bright);
+        }
+        .app-tab-btn.active {
+            background: rgba(56, 189, 248, 0.16);
+            color: var(--cyan);
+            font-weight: 700;
+            border-color: var(--border-bright);
+        }
+        .app-tab-btn.apps-catalog {
+            background: rgba(52, 211, 153, 0.14);
+            color: var(--emerald);
+            font-weight: 700;
+            border-color: rgba(52, 211, 153, 0.35);
         }
         .free-pill {
             display: inline-flex;
@@ -1445,12 +1533,9 @@
                 <a href="apps.html" class="nav-apps-tab" data-si="🚀 අපගේ ඇප්" data-en="🚀 All Apps">🚀 අපගේ ඇප්</a>
                 <a href="#android-setup" data-si="Android Setup" data-en="Android Setup">Android Setup</a>
                 <a href="#windows" data-si="Windows PC" data-en="Windows PC">Windows PC</a>
-                <a href="#singlish-chart" data-si="Singlish උදාහරණ" data-en="Singlish Examples">Singlish උදාහරණ</a>
-                <a href="#smart-tools" data-si="මුදල් පොත &amp; POS" data-en="Wallet &amp; POS">මුදල් පොත &amp; POS</a>
-                <a href="#officelite-preview" data-si="Officelite" data-en="Officelite">Officelite</a>
-                <a href="#scancraft-preview" data-si="ScanCraft" data-en="ScanCraft">ScanCraft</a>
-                <a href="#try" data-si="ටයිප් කරලා බලන්න" data-en="Try Live">ටයිප් කරලා බලන්න</a>
-                <a href="#download" data-si="Download" data-en="Download">Download</a>
+                <a href="#singlish-chart" data-si="Singlish" data-en="Singlish">Singlish</a>
+                <a href="#smart-tools" data-si="Wallet &amp; POS" data-en="Wallet &amp; POS">Wallet &amp; POS</a>
+                <a href="#try" data-si="ටයිප් බලන්න" data-en="Try Live">ටයිප් බලන්න</a>
             </nav>
 
             <div class="nav-actions">
@@ -1478,18 +1563,18 @@
     </header>
 
         <!-- APP SWITCHER TABS BAR -->
-        <div class="app-tabs-bar" style="background: var(--surface-strong); border-bottom: 1px solid var(--border); padding: 12px 0; position: sticky; top: 68px; z-index: 99; backdrop-filter: blur(12px);">
-            <div class="container" style="display: flex; gap: 12px; overflow-x: auto; align-items: center; justify-content: center; scrollbar-width: none;">
-                <a href="index.html" class="app-tab-btn active" style="display: flex; align-items: center; gap: 8px; padding: 8px 16px; border-radius: 99px; background: rgba(56, 189, 248, 0.15); color: var(--cyan); font-weight: 700; text-decoration: none; font-size: 0.9rem; white-space: nowrap; border: 1px solid var(--border-bright);">
+        <div class="app-tabs-bar">
+            <div class="container app-tabs-scroll">
+                <a href="index.html" class="app-tab-btn active">
                     <span>⌨️</span> <span>Slashboard Keyboard</span>
                 </a>
-                <a href="apps.html#scancraft" class="app-tab-btn" style="display: flex; align-items: center; gap: 8px; padding: 8px 16px; border-radius: 99px; background: rgba(15, 23, 42, 0.8); color: var(--text-muted); font-weight: 600; text-decoration: none; font-size: 0.9rem; white-space: nowrap; border: 1px solid var(--border);">
+                <a href="apps.html#scancraft" class="app-tab-btn">
                     <span>📄</span> <span>ScanCraft Scanner</span>
                 </a>
-                <a href="apps.html#officelite" class="app-tab-btn" style="display: flex; align-items: center; gap: 8px; padding: 8px 16px; border-radius: 99px; background: rgba(15, 23, 42, 0.8); color: var(--text-muted); font-weight: 600; text-decoration: none; font-size: 0.9rem; white-space: nowrap; border: 1px solid var(--border);">
+                <a href="apps.html#officelite" class="app-tab-btn">
                     <span>📚</span> <span>OfficeLite Reader</span>
                 </a>
-                <a href="apps.html" class="app-tab-btn" style="display: flex; align-items: center; gap: 8px; padding: 8px 16px; border-radius: 99px; background: rgba(52, 211, 153, 0.15); color: var(--emerald); font-weight: 700; text-decoration: none; font-size: 0.9rem; white-space: nowrap; border: 1px solid rgba(52, 211, 153, 0.3);">
+                <a href="apps.html" class="app-tab-btn apps-catalog">
                     <span>🚀</span> <span data-si="සියලුම ඇප් (All Apps)" data-en="All Apps Catalog">සියලුම ඇප් (All Apps)</span>
                 </a>
             </div>
@@ -1519,7 +1604,7 @@
                             <span>▶</span>
                             <span data-si="Google Play වෙතින් ගන්න" data-en="Get on Google Play">Google Play වෙතින් ගන්න</span>
                         </a>
-                        <a href="https://github.com/dinushlakmal/Slashboard-sinhala-Keyboard/releases/download/v4.2.4/Slashboard_Setup.exe" target="_blank" rel="noopener noreferrer" class="btn btn-windows js-windows-download">
+                        <a href="https://github.com/dinushlakmal/Slashboard-sinhala-Keyboard/releases/tag/v4.2.6" target="_blank" rel="noopener noreferrer" class="btn btn-windows js-windows-download">
                             <span>💻</span>
                             <span data-si="Windows PC Download" data-en="Download for Windows">Windows PC Download</span>
                         </a>
@@ -2074,7 +2159,7 @@
                                     <div class="dl-icon">💻</div>
                                     <div>
                                         <h3 data-si="Slashboard — Windows PC" data-en="Slashboard for Windows PC">Slashboard — Windows PC</h3>
-                                        <span class="mono" style="font-size: 0.78rem; color: var(--cyan);">v4.2.4 • Windows 10 / 11</span>
+                                        <span class="mono" style="font-size: 0.78rem; color: var(--cyan);">v4.2.6 • Windows 10 / 11</span>
                                     </div>
                                 </div>
                                 <span class="free-pill" data-si="🎁 100% නොමිලේ" data-en="🎁 100% FREE">🎁 100% නොමිලේ</span>
@@ -2362,7 +2447,7 @@
         // =========================================================================
         const DEVELOPER_EMAIL = "dinushlakmal01@gmail.com";
         const PLAY_STORE_URL = "https://play.google.com/store/apps/details?id=com.slashbord";
-        const WINDOWS_DOWNLOAD_URL = "https://github.com/dinushlakmal/Slashboard-sinhala-Keyboard/releases/download/v4.2.4/Slashboard_Setup.exe";
+        const WINDOWS_DOWNLOAD_URL = "https://github.com/dinushlakmal/Slashboard-sinhala-Keyboard/releases/tag/v4.2.6";
         const SCANCRAFT_PLAY_URL = "https://play.google.com/store/apps/details?id=com.slashstudios.scancraft";
         const OFFICELITE_PLAY_URL = "https://play.google.com/store/apps/details?id=com.slashstudios.officelite";
 
