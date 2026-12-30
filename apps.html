@@ -7,7 +7,7 @@
     <meta name="google-site-verification" content="googlee1fc35545edd459a.html" />
     <title>Slash Studios Apps — Slashboard, ScanCraft &amp; Officelite Document Reader (100% Free)</title>
     <meta name="description" content="Explore all 100% Free &amp; Offline apps crafted by Slash Studios (Dinush Lakmal): Slashboard Sinhala Keyboard (Android &amp; Windows PC), ScanCraft — PDF &amp; ID Scanner, and Officelite — 100% Offline All-in-One Android Document Reader (PDF, Word, Excel, PowerPoint, Text).">
-    <meta name="keywords" content="Slash Studios, Officelite, All Document Reader Android, Offline PDF Word Excel PowerPoint Viewer, ScanCraft, PDF &amp; ID Scanner, Slashboard Sinhala Keyboard, Dinush Lakmal, Free Android Apps Sri Lanka, සිංහල කීබෝඩ්, Document Reader Sinhala">
+    <meta name="keywords" content="Slash Studios, Officelite, All Document Reader Android, Offline PDF Word Excel PowerPoint Viewer, ScanCraft, PDF &amp; ID Scanner, Slashboard Sinhala Keyboard, Slashboard Worldwide Languages, 20+ Languages Keyboard, 16 App UI Languages, Dinush Lakmal, Free Android Apps Sri Lanka, සිංහල කීබෝඩ්, Document Reader Sinhala">
     <meta name="author" content="Dinush Lakmal | Slash Studios">
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
     <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
@@ -786,13 +786,47 @@
             font-weight: 700;
             border-color: rgba(52, 211, 153, 0.38);
         }
+        .sb-lang-banner {
+            margin-top: 22px;
+            padding: 24px 26px;
+            border-radius: var(--radius-xl);
+            background: linear-gradient(145deg, rgba(14, 165, 233, 0.12), rgba(15, 23, 42, 0.92) 55%, rgba(16, 185, 129, 0.11));
+            border: 1px solid rgba(56, 189, 248, 0.36);
+        }
+        .sb-lang-cols {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 14px;
+            margin-top: 14px;
+        }
+        .sb-lang-box {
+            padding: 14px;
+            border-radius: 14px;
+            background: rgba(5, 8, 17, 0.68);
+            border: 1px solid var(--border);
+        }
+        .sb-lang-chips {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-top: 8px;
+        }
+        .sb-lang-chip {
+            padding: 4px 9px;
+            border-radius: 8px;
+            background: rgba(15, 23, 42, 0.9);
+            border: 1px solid rgba(148, 163, 184, 0.22);
+            font-size: 0.77rem;
+            font-weight: 700;
+            color: #e2e8f0;
+        }
 
         @media (max-width: 1120px) {
             .nav-links { display: none; }
             .menu-toggle { display: inline-flex; }
         }
         @media (max-width: 1020px) {
-            .apps-grid { grid-template-columns: 1fr; }
+            .apps-grid, .sb-lang-cols { grid-template-columns: 1fr; }
             .scancraft-hero-grid, .sc-features-grid, .beta-card { grid-template-columns: 1fr; }
         }
         @media (max-width: 760px) {
@@ -1107,6 +1141,61 @@
                             </a>
                         </div>
                     </article>
+                </div>
+
+                <!-- Slashboard v5.0.2 Worldwide Languages Banner -->
+                <div class="sb-lang-banner reveal" id="slashboard-languages">
+                    <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px;">
+                        <div>
+                            <span class="mono" style="color: var(--cyan); font-size: 0.76rem; font-weight: 700;">SLASHBOARD v5.0.2 • WORLDWIDE SUPPORT</span>
+                            <h3 style="font-size: 1.15rem; font-weight: 800; color: #fff; margin-top: 3px;"
+                                data-si="🌐 ලෝක භාෂා 20+, Play On-Demand පැක් 10 &amp; App UI භාෂා 16"
+                                data-en="🌐 20+ Worldwide Languages, 10 Play On-Demand Packs &amp; 16 App UI Locales">
+                                🌐 ලෝක භාෂා 20+, Play On-Demand පැක් 10 &amp; App UI භාෂා 16
+                            </h3>
+                        </div>
+                        <a href="index.html#worldwide-languages" class="btn btn-primary btn-sm" data-si="සම්පූර්ණ විස්තර බලන්න →" data-en="Explore All Languages →">සම්පූර්ණ විස්තර බලන්න →</a>
+                    </div>
+                    <div class="sb-lang-cols">
+                        <div class="sb-lang-box">
+                            <div class="mono" style="color: var(--emerald); font-size: 0.72rem; font-weight: 700;">3 CORE + 7 BUNDLED OFFLINE</div>
+                            <div class="sb-lang-chips">
+                                <span class="sb-lang-chip">සිංහල</span>
+                                <span class="sb-lang-chip">தமிழ்</span>
+                                <span class="sb-lang-chip">English</span>
+                                <span class="sb-lang-chip">हिन्दी (Hindi)</span>
+                                <span class="sb-lang-chip">മലയാളം</span>
+                                <span class="sb-lang-chip">বাংলা</span>
+                                <span class="sb-lang-chip">తెలుగు</span>
+                                <span class="sb-lang-chip">ಕನ್ನಡ</span>
+                                <span class="sb-lang-chip">العربية (Arabic)</span>
+                                <span class="sb-lang-chip">Indonesia</span>
+                            </div>
+                        </div>
+                        <div class="sb-lang-box">
+                            <div class="mono" style="color: var(--cyan); font-size: 0.72rem; font-weight: 700;">10 PLAY ON-DEMAND PACKS</div>
+                            <div class="sb-lang-chips">
+                                <span class="sb-lang-chip">Español</span>
+                                <span class="sb-lang-chip">Français</span>
+                                <span class="sb-lang-chip">Português</span>
+                                <span class="sb-lang-chip">Deutsch</span>
+                                <span class="sb-lang-chip">Italiano</span>
+                                <span class="sb-lang-chip">Türkçe</span>
+                                <span class="sb-lang-chip">Русский</span>
+                                <span class="sb-lang-chip">اردو (Urdu)</span>
+                                <span class="sb-lang-chip">Bahasa Melayu</span>
+                                <span class="sb-lang-chip">Filipino</span>
+                            </div>
+                        </div>
+                        <div class="sb-lang-box">
+                            <div class="mono" style="color: #a5b4fc; font-size: 0.72rem; font-weight: 700;">v5.0.2 SMART UPGRADES</div>
+                            <p style="font-size: 0.81rem; color: #cbd5e1; margin-top: 6px; line-height: 1.5;"
+                               data-si="16 App UI භාෂා (Android 13+ Sync), Enabled-Only Voice Typing &amp; Translator, Latin Autocorrect/Bigrams (9 භාෂා), සහ Play On-Demand HD Wallpapers 25 සමඟ කුඩා APK ප්‍රමාණය."
+                               data-en="16 App UI languages (Android 13+ sync), filtered Enabled-Only Voice Typing &amp; Translator, Latin Autocorrect/Bigrams across 9 packs, and slimmer APK with On-Demand HD Wallpapers.">
+                                16 App UI භාෂා (Android 13+ Sync), Enabled-Only Voice Typing &amp; Translator, Latin Autocorrect/Bigrams (9 භාෂා), සහ Play On-Demand HD Wallpapers 25 සමඟ කුඩා APK ප්‍රමාණය.
+                            </p>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>

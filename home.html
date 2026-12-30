@@ -7,7 +7,7 @@
     <meta name="google-site-verification" content="googlee1fc35545edd459a.html" />
     <title>Slashboard User Guide (v5.0.2) — Android &amp; Windows සිංහල &amp; දෙමළ කීබෝඩ් භාවිතා කරන හැටි</title>
     <meta name="description" content="Slashboard Android සහ Windows PC සිංහල හා දෙමළ (Tanglish) කීබෝඩ් භාවිතා කරන හැටි, Singlish &amp; Tanglish උදාහරණ, Smart Wallet, Mini-POS, Officelite Document Reader සහ Android TV උපදෙස් — Dinush Lakmal | Slash Studios.">
-    <meta name="keywords" content="Slashboard Guide, Slashboard භාවිතා කරන හැටි, Singlish Chart, Tanglish Tamil Typing, Sinhala Typing Guide, Slashboard Windows PC, Officelite Document Reader, ScanCraft, Singlish to Sinhala Unicode, Wijesekara Layout, Smart Wallet, Mini-POS, Dinush Lakmal, Slash Studios">
+    <meta name="keywords" content="Slashboard Guide, Slashboard භාවිතා කරන හැටි, Worldwide Languages Keyboard, Spanish French German Arabic Hindi Russian Urdu Malay Filipino, 16 App UI Languages, Singlish Chart, Tanglish Tamil Typing, Sinhala Typing Guide, Slashboard Windows PC, Officelite Document Reader, ScanCraft, Singlish to Sinhala Unicode, Wijesekara Layout, Smart Wallet, Mini-POS, Dinush Lakmal, Slash Studios">
     <meta name="author" content="Dinush Lakmal | Slash Studios">
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
     <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
@@ -238,6 +238,26 @@
             border: 1px solid rgba(129, 140, 248, 0.34);
             color: #e0e7ff; font-size: 0.77rem; font-weight: 700;
         }
+        .lang-hub-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+        .lang-pill-list { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 12px; }
+        .lang-chip {
+            display: inline-flex; align-items: center; gap: 5px;
+            padding: 5px 10px; border-radius: 10px;
+            background: rgba(5, 8, 17, 0.78); border: 1px solid var(--border);
+            font-size: 0.8rem; font-weight: 700; color: #f8fafc;
+        }
+        .lang-chip small { color: var(--text-muted); font-size: 0.72rem; font-weight: 600; }
+        .lang-ui-card {
+            margin-top: 16px; padding: 20px; border-radius: var(--radius-lg);
+            background: linear-gradient(135deg, rgba(16, 185, 129, 0.11), rgba(15, 23, 42, 0.9) 55%, rgba(56, 189, 248, 0.12));
+            border: 1px solid rgba(52, 211, 153, 0.35);
+        }
+        .lang-ui-chip {
+            padding: 4px 10px; border-radius: 999px;
+            background: rgba(5, 8, 17, 0.78); border: 1px solid rgba(52, 211, 153, 0.32);
+            font-size: 0.77rem; font-weight: 700; color: #d1fae5;
+        }
+        @media (max-width: 900px) { .lang-hub-grid { grid-template-columns: 1fr; } }
 
         @media (max-width: 1060px) {
             .nav-links { display: none; }
@@ -262,6 +282,7 @@
             <nav class="nav-links" aria-label="Primary">
                 <a href="index.html" data-si="මුල් පිටුව" data-en="Home">මුල් පිටුව</a>
                 <a href="apps.html" data-si="අපගේ ඇප්" data-en="All Apps">අපගේ ඇප්</a>
+                <a href="#worldwide-languages" data-si="🌐 භාෂා 20+" data-en="🌐 20+ Languages">🌐 භාෂා 20+</a>
                 <a href="#android-setup" data-si="Android Setup" data-en="Android Setup">Android Setup</a>
                 <a href="#windows-guide" data-si="Windows PC" data-en="Windows PC">Windows PC</a>
                 <a href="#singlish-chart" data-si="Singlish" data-en="Singlish">Singlish</a>
@@ -280,6 +301,7 @@
         <div class="mobile-drawer" id="mobileDrawer">
             <a href="index.html" data-si="🏠 මුල් පිටුව (Home)" data-en="🏠 Home">🏠 මුල් පිටුව (Home)</a>
             <a href="apps.html" data-si="🚀 අපගේ ඇප් (All Apps)" data-en="🚀 All Apps">🚀 අපගේ ඇප් (All Apps)</a>
+            <a href="#worldwide-languages" data-si="🌐 ලෝක භාෂා 20+ සහ App UI භාෂා 16" data-en="🌐 20+ Worldwide Languages &amp; 16 UI Locales">🌐 ලෝක භාෂා 20+ සහ App UI භාෂා 16</a>
             <a href="#android-setup" data-si="📱 Android Setup" data-en="📱 Android Setup">📱 Android Setup</a>
             <a href="#windows-guide" data-si="💻 Windows PC" data-en="💻 Windows PC">💻 Windows PC</a>
             <a href="#singlish-chart" data-si="🔤 Singlish උදාහරණ" data-en="🔤 Singlish Examples">🔤 Singlish උදාහරණ</a>
@@ -296,11 +318,12 @@
                 <span data-si="Slashboard භාවිතා කරන" data-en="How to Use">Slashboard භාවිතා කරන</span>
                 <span class="grad-text" data-si="සරලම මාර්ගෝපදේශය" data-en="Slashboard Easily">සරලම මාර්ගෝපදේශය</span>
             </h1>
-            <p data-si="Android Phone එකේ සිට Windows පරිගණකය දක්වා, විනාඩියෙන් සිංහල සහ දෙමළ (Tanglish) ටයිපින් පටන් ගන්නා හැටි සරලව මෙතනින් ඉගෙන ගන්න."
-               data-en="Start typing Sinhala &amp; Tamil (Tanglish) in under a minute on Android Phones, Android TV, and Windows PCs.">
-                Android Phone එකේ සිට Windows පරිගණකය දක්වා, විනාඩියෙන් සිංහල සහ දෙමළ (Tanglish) ටයිපින් පටන් ගන්නා හැටි සරලව මෙතනින් ඉගෙන ගන්න.
+            <p data-si="Android Phone එකේ සිට Windows පරිගණකය දක්වා, විනාඩියෙන් සිංහල, දෙමළ (Tanglish) හා ලෝක භාෂා 20+ ටයිපින් පටන් ගන්නා හැටි සරලව මෙතනින් ඉගෙන ගන්න."
+               data-en="Start typing Sinhala, Tamil (Tanglish), and 20+ worldwide languages in under a minute on Android Phones, Android TV, and Windows PCs.">
+                Android Phone එකේ සිට Windows පරිගණකය දක්වා, විනාඩියෙන් සිංහල, දෙමළ (Tanglish) හා ලෝක භාෂා 20+ ටයිපින් පටන් ගන්නා හැටි සරලව මෙතනින් ඉගෙන ගන්න.
             </p>
             <div class="quick-nav">
+                <a href="#worldwide-languages" class="btn btn-primary" data-si="🌐 භාෂා 20+ (Worldwide)" data-en="🌐 20+ Languages (Worldwide)">🌐 භාෂා 20+ (Worldwide)</a>
                 <a href="#android-setup" class="btn btn-ghost" data-si="1. Android Setup" data-en="1. Android Setup">1. Android Setup</a>
                 <a href="#windows-guide" class="btn btn-windows" data-si="2. Windows PC (අලුත්)" data-en="2. Windows PC (New)">2. Windows PC (අලුත්)</a>
                 <a href="#singlish-chart" class="btn btn-ghost" data-si="3. Singlish උදාහරණ" data-en="3. Singlish Examples">3. Singlish උදාහරණ</a>
@@ -396,6 +419,84 @@
                 <div class="cheat-item"><span class="kbd">shri</span><span class="si-val">ශ්‍රි</span></div>
                 <div class="cheat-item"><span class="kbd">thx</span><span class="si-val">ස්තූතියි</span></div>
                 <div class="cheat-item"><span class="kbd">mcn</span><span class="si-val">මචන්</span></div>
+            </div>
+        </section>
+
+        <!-- 🌐 Worldwide Languages & 16 UI Locales -->
+        <section id="worldwide-languages">
+            <h2 class="sec-title" data-si="🌐 ලෝක භාෂා 20+ සහ App UI භාෂා 16 (v5.0.2)" data-en="🌐 20+ Worldwide Languages &amp; 16 App UI Locales (v5.0.2)">🌐 ලෝක භාෂා 20+ සහ App UI භාෂා 16 (v5.0.2)</h2>
+            <p class="sec-sub"
+               data-si="Settings → Language Packs වලින් ඔබට අවශ්‍ය ඕනෑම ලෝක භාෂාවක් 1-Tap එකකින් සක්‍රීය කරන්න. Google Play On-Demand භාෂා 10 අවශ්‍ය වූ විට ස්වයංක්‍රීයව download වේ."
+               data-en="Enable any language under Settings → Language Packs. The 10 Google Play On-Demand packs download automatically only when activated.">
+                Settings → Language Packs වලින් ඔබට අවශ්‍ය ඕනෑම ලෝක භාෂාවක් 1-Tap එකකින් සක්‍රීය කරන්න. Google Play On-Demand භාෂා 10 අවශ්‍ය වූ විට ස්වයංක්‍රීයව download වේ.
+            </p>
+
+            <div class="lang-hub-grid">
+                <div class="card">
+                    <div class="mono" style="color: var(--emerald); font-size: 0.76rem; font-weight: 700; margin-bottom: 6px;">3 CORE • OFFLINE</div>
+                    <h3 data-si="ශ්‍රී ලංකා ප්‍රධාන භාෂා" data-en="Sri Lankan &amp; English Core">ශ්‍රී ලංකා ප්‍රධාන භාෂා</h3>
+                    <div class="lang-pill-list">
+                        <span class="lang-chip">සිංහල <small>Singlish • Wijesekara</small></span>
+                        <span class="lang-chip">தமிழ் <small>Tanglish • Tamil</small></span>
+                        <span class="lang-chip">English <small>QWERTY</small></span>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="mono" style="color: var(--cyan); font-size: 0.76rem; font-weight: 700; margin-bottom: 6px;">7 BUNDLED GLOBAL PACKS</div>
+                    <h3 data-si="Built-In ගෝලීය භාෂා (7)" data-en="Built-In Global Packs (7)">Built-In ගෝලීය භාෂා (7)</h3>
+                    <div class="lang-pill-list">
+                        <span class="lang-chip">हिन्दी <small>Hindi</small></span>
+                        <span class="lang-chip">മലയാളം <small>Malayalam</small></span>
+                        <span class="lang-chip">বাংলা <small>Bengali</small></span>
+                        <span class="lang-chip">తెలుగు <small>Telugu</small></span>
+                        <span class="lang-chip">ಕನ್ನಡ <small>Kannada</small></span>
+                        <span class="lang-chip">العربية <small>Arabic</small></span>
+                        <span class="lang-chip">Bahasa Indonesia</span>
+                    </div>
+                </div>
+                <div class="card" style="border-color: rgba(56, 189, 248, 0.38);">
+                    <div class="mono" style="color: var(--cyan); font-size: 0.76rem; font-weight: 700; margin-bottom: 6px;">10 PLAY ON-DEMAND PACKS</div>
+                    <h3 data-si="On-Demand ලෝක භාෂා (10)" data-en="On-Demand Worldwide (10)">On-Demand ලෝක භාෂා (10)</h3>
+                    <div class="lang-pill-list">
+                        <span class="lang-chip">Español <small>Spanish</small></span>
+                        <span class="lang-chip">Français <small>French</small></span>
+                        <span class="lang-chip">Português</span>
+                        <span class="lang-chip">Deutsch <small>German</small></span>
+                        <span class="lang-chip">Italiano <small>Italian</small></span>
+                        <span class="lang-chip">Türkçe <small>Turkish</small></span>
+                        <span class="lang-chip">Русский <small>Russian</small></span>
+                        <span class="lang-chip">اردو <small>Urdu</small></span>
+                        <span class="lang-chip">Bahasa Melayu</span>
+                        <span class="lang-chip">Filipino</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="lang-ui-card">
+                <h3 style="margin-bottom: 6px;" data-si="⚙️ App UI භාෂා 16 (Android 13+ System Sync) &amp; Smart Voice/Translator" data-en="⚙️ 16 App UI Languages (Android 13+ Sync) &amp; Filtered Voice/Translator">⚙️ App UI භාෂා 16 (Android 13+ System Sync) &amp; Smart Voice/Translator</h3>
+                <p style="color: #cbd5e1; font-size: 0.88rem; margin-bottom: 10px;"
+                   data-si="ඇප් එකේ Settings සහ Setup තිර භාෂා 16කින් ලබාගත හැකි අතර Voice Typing / Translator මෙනු වල පෙන්වන්නේ ඔබ Enable කළ භාෂා පමණි. Stock HD Wallpapers 25 Theme තිරය විවෘත කළ විට Play හරහා auto-download වේ."
+                   data-en="Choose from 16 App UI languages (with Android 13+ per-app sync), enjoy clutter-free Voice Typing &amp; Translator filtered to your enabled languages, and automatic On-Demand HD Wallpapers when opening Themes.">
+                    ඇප් එකේ Settings සහ Setup තිර භාෂා 16කින් ලබාගත හැකි අතර Voice Typing / Translator මෙනු වල පෙන්වන්නේ ඔබ Enable කළ භාෂා පමණි. Stock HD Wallpapers 25 Theme තිරය විවෘත කළ විට Play හරහා auto-download වේ.
+                </p>
+                <div class="lang-pill-list">
+                    <span class="lang-ui-chip">English</span>
+                    <span class="lang-ui-chip">සිංහල</span>
+                    <span class="lang-ui-chip">தமிழ்</span>
+                    <span class="lang-ui-chip">हिन्दी</span>
+                    <span class="lang-ui-chip">العربية</span>
+                    <span class="lang-ui-chip">Bahasa Indonesia</span>
+                    <span class="lang-ui-chip">Español</span>
+                    <span class="lang-ui-chip">Français</span>
+                    <span class="lang-ui-chip">اردو</span>
+                    <span class="lang-ui-chip">Português</span>
+                    <span class="lang-ui-chip">Deutsch</span>
+                    <span class="lang-ui-chip">Italiano</span>
+                    <span class="lang-ui-chip">Türkçe</span>
+                    <span class="lang-ui-chip">Русский</span>
+                    <span class="lang-ui-chip">Bahasa Melayu</span>
+                    <span class="lang-ui-chip">Filipino</span>
+                </div>
             </div>
         </section>
 

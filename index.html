@@ -7,7 +7,7 @@
     <meta name="google-site-verification" content="googlee1fc35545edd459a.html" />
     <title>Slashboard Sinhala &amp; Tamil Keyboard — Android &amp; Windows PC (v5.0.2)</title>
     <meta name="description" content="Slashboard Keyboard (Slash Studios by Dinush Lakmal) v5.0.2 — Android Phone, Tablet, Android TV සහ Windows 10/11 පරිගණක සඳහා වේගවත් 100% Offline සිංහල, දෙමළ (Tanglish) හා ලෝක භාෂා 20+ කීබෝඩ් ඇප් එක. Play On-Demand Language &amp; HD Wallpaper Packs, App UI භාෂා 16, Smart Voice Typing, Translator, Smart Wallet &amp; Mini-POS.">
-    <meta name="keywords" content="Slashboard, Slashboard Sinhala Keyboard, Slashboard Tamil Keyboard, Tanglish Keyboard Sri Lanka, Slashboard-sinhala-Keyboard, Slashboard Windows, Slashboard PC, Slashboard APK, සිංහල කීබෝඩ්, දෙමළ කීබෝඩ්, Singlish to Sinhala, Tanglish to Tamil, Wijesekara Keyboard, Smart Wallet, Mini-POS, Dinush Lakmal, Slash Studios">
+    <meta name="keywords" content="Slashboard, Slashboard Sinhala Keyboard, Slashboard Tamil Keyboard, Tanglish Keyboard Sri Lanka, Worldwide Languages Keyboard, Spanish French German Arabic Hindi Russian Urdu Malay Filipino Keyboard, Play On-Demand Language Packs, Slashboard-sinhala-Keyboard, Slashboard Windows, Slashboard PC, Slashboard APK, සිංහල කීබෝඩ්, දෙමළ කීබෝඩ්, Singlish to Sinhala, Tanglish to Tamil, Wijesekara Keyboard, Smart Wallet, Mini-POS, Dinush Lakmal, Slash Studios">
     <meta name="author" content="Dinush Lakmal | Slash Studios">
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
     <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
@@ -44,7 +44,7 @@
           "name": "Slashboard Sinhala & Tamil Keyboard",
           "alternateName": ["Slashboard", "Slashboard සිංහල කීබෝඩ්", "Slash Studios Slashboard"],
           "url": "https://dinushlakmal.github.io/Slashboard-sinhala-Keyboard/",
-          "inLanguage": ["si", "ta", "en"],
+          "inLanguage": ["si", "ta", "en", "hi", "ml", "bn", "te", "kn", "ar", "id", "es", "fr", "pt", "de", "it", "tr", "ru", "ur", "ms", "fil"],
           "publisher": {
             "@type": "Organization",
             "name": "Slash Studios",
@@ -1502,6 +1502,146 @@
             .officelite-home-card { padding: 20px; }
             .ol-spec-grid { grid-template-columns: 1fr; }
         }
+
+        /* Worldwide Languages Showcase */
+        .lang-hub-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+        }
+        .lang-group-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-xl);
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 16px;
+            transition: transform 0.25s ease, border-color 0.25s ease;
+        }
+        .lang-group-card:hover {
+            transform: translateY(-3px);
+            border-color: var(--border-bright);
+        }
+        .lang-group-card.ondemand {
+            background: linear-gradient(155deg, rgba(14, 165, 233, 0.14), rgba(15, 23, 42, 0.92) 55%, rgba(16, 185, 129, 0.12));
+            border-color: rgba(56, 189, 248, 0.42);
+            box-shadow: 0 20px 48px -22px rgba(56, 189, 248, 0.35);
+        }
+        .lang-group-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 4px 10px;
+            border-radius: 999px;
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 0.04em;
+            background: rgba(56, 189, 248, 0.14);
+            border: 1px solid rgba(56, 189, 248, 0.35);
+            color: var(--cyan);
+            margin-bottom: 10px;
+        }
+        .lang-group-badge.emerald {
+            background: rgba(52, 211, 153, 0.14);
+            border-color: rgba(52, 211, 153, 0.4);
+            color: var(--emerald);
+        }
+        .lang-group-card h3 {
+            font-size: 1.12rem;
+            font-weight: 800;
+            margin-bottom: 6px;
+            color: #fff;
+        }
+        .lang-group-sub {
+            font-size: 0.87rem;
+            color: var(--text-muted);
+            margin-bottom: 14px;
+            line-height: 1.55;
+        }
+        .lang-pill-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        .lang-chip {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 7px 11px;
+            border-radius: 11px;
+            background: rgba(5, 8, 17, 0.76);
+            border: 1px solid rgba(148, 163, 184, 0.22);
+            font-size: 0.82rem;
+            font-weight: 700;
+            color: #f8fafc;
+        }
+        .lang-chip small {
+            color: var(--text-muted);
+            font-weight: 600;
+            font-size: 0.74rem;
+        }
+        .lang-chip.highlight {
+            border-color: rgba(56, 189, 248, 0.42);
+            background: rgba(14, 165, 233, 0.1);
+        }
+        .lang-group-foot {
+            padding-top: 12px;
+            border-top: 1px solid var(--border);
+            font-size: 0.8rem;
+            color: #cbd5e1;
+            line-height: 1.5;
+        }
+        .lang-ui-bar {
+            margin-top: 20px;
+            padding: 24px 26px;
+            border-radius: var(--radius-xl);
+            background: linear-gradient(135deg, rgba(16, 185, 129, 0.11), rgba(15, 23, 42, 0.9) 50%, rgba(56, 189, 248, 0.12));
+            border: 1px solid rgba(52, 211, 153, 0.34);
+        }
+        .lang-ui-head {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            margin-bottom: 14px;
+        }
+        .lang-ui-chips {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        .lang-ui-chip {
+            padding: 5px 11px;
+            border-radius: 999px;
+            background: rgba(5, 8, 17, 0.78);
+            border: 1px solid rgba(52, 211, 153, 0.32);
+            font-size: 0.78rem;
+            font-weight: 700;
+            color: #d1fae5;
+        }
+        .lang-v5-notes {
+            margin-top: 16px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+        }
+        .lang-v5-note {
+            padding: 12px 14px;
+            border-radius: 14px;
+            background: rgba(5, 8, 17, 0.65);
+            border: 1px solid var(--border);
+            font-size: 0.83rem;
+            color: #cbd5e1;
+            line-height: 1.5;
+        }
+        @media (max-width: 980px) {
+            .lang-hub-grid, .lang-v5-notes {
+                grid-template-columns: 1fr;
+            }
+        }
     </style>
 </head>
 <body>
@@ -1531,6 +1671,7 @@
 
             <nav class="nav-links" aria-label="Primary">
                 <a href="apps.html" class="nav-apps-tab" data-si="🚀 අපගේ ඇප්" data-en="🚀 All Apps">🚀 අපගේ ඇප්</a>
+                <a href="#worldwide-languages" data-si="🌐 භාෂා 20+" data-en="🌐 20+ Languages">🌐 භාෂා 20+</a>
                 <a href="#android-setup" data-si="Android Setup" data-en="Android Setup">Android Setup</a>
                 <a href="#windows" data-si="Windows PC" data-en="Windows PC">Windows PC</a>
                 <a href="#singlish-chart" data-si="Singlish" data-en="Singlish">Singlish</a>
@@ -1549,6 +1690,7 @@
         </div>
         <div class="mobile-drawer" id="mobileDrawer">
             <a href="apps.html" data-si="🚀 අපගේ සියලුම ඇප් — All Apps (100% Free!)" data-en="🚀 All Slash Studios Apps (100% Free!)">🚀 අපගේ සියලුම ඇප් — All Apps (100% Free!)</a>
+            <a href="#worldwide-languages" data-si="🌐 ලෝක භාෂා 20+ සහ App UI භාෂා 16 (අලුත්)" data-en="🌐 20+ Worldwide Languages &amp; 16 UI Locales (New)">🌐 ලෝක භාෂා 20+ සහ App UI භාෂා 16 (අලුත්)</a>
             <a href="#android-setup" data-si="📱 1. Android Phone එකේ සක්‍රීය කරන හැටි" data-en="📱 1. Android Setup (3 Easy Steps)">📱 1. Android Phone එකේ සක්‍රීය කරන හැටි</a>
             <a href="#windows" data-si="💻 2. Windows PC සිංහල ටයිපින්" data-en="💻 2. Windows PC Sinhala Typing">💻 2. Windows PC සිංහල ටයිපින්</a>
             <a href="#singlish-chart" data-si="🔤 3. සරල Singlish උදාහරණ" data-en="🔤 3. Everyday Singlish Cheat Sheet">🔤 3. සරල Singlish උදාහරණ</a>
@@ -1612,11 +1754,13 @@
 
                     <div class="trust-row">
                         <div class="trust-item"><span class="check">✓</span> <span data-si="100% නොමිලේ" data-en="100% Free">100% නොමිලේ</span></div>
+                        <div class="trust-item"><span class="check">✓</span> <span data-si="ලෝක භාෂා 20+" data-en="20+ Worldwide Languages">ලෝක භාෂා 20+</span></div>
                         <div class="trust-item"><span class="check">✓</span> <span data-si="Internet නැතුව වැඩ" data-en="Works 100% Offline">Internet නැතුව වැඩ</span></div>
                         <div class="trust-item"><span class="check">✓</span> <span data-si="පෞද්ගලික දත්ත සුරක්ෂිතයි" data-en="Zero Keylogging">පෞද්ගලික දත්ත සුරක්ෂිතයි</span></div>
                     </div>
 
                     <div class="quick-nav">
+                        <a href="#worldwide-languages" class="btn btn-primary btn-sm" data-si="🌐 භාෂා 20+ (Worldwide)" data-en="🌐 20+ Languages (Worldwide)">🌐 භාෂා 20+ (Worldwide)</a>
                         <a href="#android-setup" class="btn btn-ghost btn-sm" data-si="1. Android Setup" data-en="1. Android Setup">1. Android Setup</a>
                         <a href="#windows" class="btn btn-windows btn-sm" data-si="2. Windows PC (අලුත්)" data-en="2. Windows PC (New)">2. Windows PC (අලුත්)</a>
                         <a href="#singlish-chart" class="btn btn-ghost btn-sm" data-si="3. Singlish උදාහරණ" data-en="3. Singlish Examples">3. Singlish උදාහරණ</a>
@@ -1818,6 +1962,182 @@
                             ඔබ ටයිප් කරන මැසේජ්, Password හෝ බැංකු විස්තර කිසිවක් අපි එකතු කරන්නේ නෑ. හැමදේම ඔබේ උපාංගය ඇතුළෙම විතරයි.
                         </p>
                     </article>
+
+                    <article class="feature-card reveal">
+                        <div class="feat-icon">🌐</div>
+                        <h3 data-si="ලෝක භාෂා 20+ (Play On-Demand)" data-en="20+ Worldwide Languages (Play On-Demand)">ලෝක භාෂා 20+ (Play On-Demand)</h3>
+                        <p data-si="සිංහල, දෙමළ, English සහ Built-in භාෂා 7ට අමතරව Spanish, French, German, Russian, Urdu, Malay, Filipino ඇතුළු භාෂා 10ක් අවශ්‍ය වූ විට Play හරහා ස්වයංක්‍රීයව ගන්න."
+                           data-en="Sinhala, Tamil &amp; English plus 7 bundled regional packs and 10 Play On-Demand packs (Spanish, French, German, Russian, Urdu, Malay, Filipino &amp; more) with Latin autocorrect &amp; bigrams.">
+                            සිංහල, දෙමළ, English සහ Built-in භාෂා 7ට අමතරව Spanish, French, German, Russian, Urdu, Malay, Filipino ඇතුළු භාෂා 10ක් අවශ්‍ය වූ විට Play හරහා ස්වයංක්‍රීයව ගන්න.
+                        </p>
+                    </article>
+
+                    <article class="feature-card reveal">
+                        <div class="feat-icon">⚙️</div>
+                        <h3 data-si="App UI භාෂා 16 &amp; Android 13+ Sync" data-en="16 App UI Languages &amp; Android 13+ Sync">App UI භාෂා 16 &amp; Android 13+ Sync</h3>
+                        <p data-si="Settings සහ Setup තිර 16 භාෂාවකින් පරිවර්තනය කර ඇත. Android 13+ උපාංග වල System Per-App Language Settings සමඟ ස්වයංක්‍රීයව sync වේ."
+                           data-en="Complete Settings &amp; Setup interface localized in 16 languages, synced seamlessly with Android 13+ System Per-App Language settings.">
+                            Settings සහ Setup තිර 16 භාෂාවකින් පරිවර්තනය කර ඇත. Android 13+ උපාංග වල System Per-App Language Settings සමඟ ස්වයංක්‍රීයව sync වේ.
+                        </p>
+                    </article>
+
+                    <article class="feature-card reveal">
+                        <div class="feat-icon">🎙️</div>
+                        <h3 data-si="Enabled-Only Voice Typing &amp; Translator" data-en="Filtered Voice Typing &amp; Translator">Enabled-Only Voice Typing &amp; Translator</h3>
+                        <p data-si="Voice Typing සහ Instant Translator ලැයිස්තු වල පෙන්වන්නේ ඔබ Enable කළ භාෂා පමණයි — භාෂා සෙවීමට කාලය නාස්ති නොවේ."
+                           data-en="Voice Typing and Instant Translator menus filter cleanly to show only the keyboard languages you enabled — faster switching with zero clutter.">
+                            Voice Typing සහ Instant Translator ලැයිස්තු වල පෙන්වන්නේ ඔබ Enable කළ භාෂා පමණයි — භාෂා සෙවීමට කාලය නාස්ති නොවේ.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- WORLDWIDE LANGUAGES & 16 UI LOCALES SHOWCASE -->
+        <section id="worldwide-languages" class="reveal">
+            <div class="container">
+                <div class="sec-head">
+                    <span class="sec-kicker mono">WORLDWIDE LANGUAGES • v5.0.2</span>
+                    <h2 data-si="ලෝක භාෂා 20+ හා App UI භාෂා 16ක සම්පූර්ණ සහය"
+                        data-en="20+ Worldwide Typing Languages &amp; 16 App UI Locales">
+                        ලෝක භාෂා 20+ හා App UI භාෂා 16ක සම්පූර්ණ සහය
+                    </h2>
+                    <p data-si="ශ්‍රී ලංකාවේ සිංහල, දෙමළ සහ English වලට අමතරව දකුණු ආසියාතික, අරාබි සහ යුරෝපීය භාෂා 20+ ක් දැන් Slashboard එකෙන්ම ටයිප් කරන්න. ඔබ Enable කරන ලෝක භාෂා පැක් පමණක් Google Play Asset Delivery හරහා ස්වයංක්‍රීයව download වේ!"
+                       data-en="Type across 20+ languages right inside Slashboard — combining Sri Lankan core layouts, 7 bundled offline global packs, and 10 Google Play On-Demand worldwide packs so your initial download stays light.">
+                        ශ්‍රී ලංකාවේ සිංහල, දෙමළ සහ English වලට අමතරව දකුණු ආසියාතික, අරාබි සහ යුරෝපීය භාෂා 20+ ක් දැන් Slashboard එකෙන්ම ටයිප් කරන්න. ඔබ Enable කරන ලෝක භාෂා පැක් පමණක් Google Play Asset Delivery හරහා ස්වයංක්‍රීයව download වේ!
+                    </p>
+                </div>
+
+                <div class="lang-hub-grid">
+                    <!-- 1. Core Built-In -->
+                    <article class="lang-group-card">
+                        <div>
+                            <span class="lang-group-badge emerald mono" data-si="BUILT-IN OFFLINE • 3 CORE" data-en="BUILT-IN OFFLINE • 3 CORE">BUILT-IN OFFLINE • 3 CORE</span>
+                            <h3 data-si="ශ්‍රී ලංකා ප්‍රධාන භාෂා (3)" data-en="Sri Lankan &amp; English Core (3)">ශ්‍රී ලංකා ප්‍රධාන භාෂා (3)</h3>
+                            <p class="lang-group-sub"
+                               data-si="Internet නැතිව මුල සිටම සම්පූර්ණයෙන්ම ඇතුළත් කළ වේගවත් ටයිපින් Layouts."
+                               data-en="Pre-installed 100% offline layouts with smart Singlish, Tanglish &amp; English autocorrect.">
+                                Internet නැතිව මුල සිටම සම්පූර්ණයෙන්ම ඇතුළත් කළ වේගවත් ටයිපින් Layouts.
+                            </p>
+                            <div class="lang-pill-list">
+                                <span class="lang-chip highlight">සිංහල <small>Singlish • Phonetic • Wijesekara</small></span>
+                                <span class="lang-chip highlight">தமிழ் <small>Tanglish • Tamil</small></span>
+                                <span class="lang-chip highlight">English <small>QWERTY • Smart Autocorrect</small></span>
+                            </div>
+                        </div>
+                        <div class="lang-group-foot"
+                             data-si="සිංහල Next-Word prediction, සංයුක්ත අකුරු, සහ Instant Translator සහිතයි."
+                             data-en="Includes personalized next-word learning, Sinhala/Tamil engines &amp; instant translation.">
+                            සිංහල Next-Word prediction, සංයුක්ත අකුරු, සහ Instant Translator සහිතයි.
+                        </div>
+                    </article>
+
+                    <!-- 2. Built-In Global Packs (7) -->
+                    <article class="lang-group-card">
+                        <div>
+                            <span class="lang-group-badge mono" data-si="BUNDLED OFFLINE • 7 PACKS" data-en="BUNDLED OFFLINE • 7 PACKS">BUNDLED OFFLINE • 7 PACKS</span>
+                            <h3 data-si="Built-In කලාපීය හා ගෝලීය භාෂා (7)" data-en="Built-In Regional &amp; Global Packs (7)">Built-In කලාපීය හා ගෝලීය භාෂා (7)</h3>
+                            <p class="lang-group-sub"
+                               data-si="ඇප් එක සමඟම offline පැමිණෙන අතිරේක භාෂා 7 — Settings වලින් 1-Tap එකකින් ON කරන්න."
+                               data-en="7 ready-to-enable offline language packs bundled right inside Slashboard for instant activation.">
+                                ඇප් එක සමඟම offline පැමිණෙන අතිරේක භාෂා 7 — Settings වලින් 1-Tap එකකින් ON කරන්න.
+                            </p>
+                            <div class="lang-pill-list">
+                                <span class="lang-chip">हिन्दी <small>Hindi • hi</small></span>
+                                <span class="lang-chip">മലയാളം <small>Malayalam • ml</small></span>
+                                <span class="lang-chip">বাংলা <small>Bengali • bn</small></span>
+                                <span class="lang-chip">తెలుగు <small>Telugu • te</small></span>
+                                <span class="lang-chip">ಕನ್ನಡ <small>Kannada • kn</small></span>
+                                <span class="lang-chip">العربية <small>Arabic • ar</small></span>
+                                <span class="lang-chip">Bahasa Indonesia <small>id</small></span>
+                            </div>
+                        </div>
+                        <div class="lang-group-foot"
+                             data-si="Bahasa Indonesia සඳහා Latin Autocorrect සහ Next-Word Bigrams ඇතුළත් වේ."
+                             data-en="Includes built-in Latin autocorrect &amp; next-word bigrams for Bahasa Indonesia.">
+                            Bahasa Indonesia සඳහා Latin Autocorrect සහ Next-Word Bigrams ඇතුළත් වේ.
+                        </div>
+                    </article>
+
+                    <!-- 3. Google Play On-Demand Worldwide Packs (10) -->
+                    <article class="lang-group-card ondemand">
+                        <div>
+                            <span class="lang-group-badge mono" data-si="PLAY ON-DEMAND • 10 PACKS" data-en="PLAY ON-DEMAND • 10 PACKS">PLAY ON-DEMAND • 10 PACKS</span>
+                            <h3 data-si="Google Play On-Demand ලෝක භාෂා (10)" data-en="Google Play On-Demand Worldwide (10)">Google Play On-Demand ලෝක භාෂා (10)</h3>
+                            <p class="lang-group-sub"
+                               data-si="ඔබ තෝරන විට පමණක් Google Play Asset Delivery හරහා download වන යුරෝපීය හා ආසියානු භාෂා 10."
+                               data-en="European, Americas &amp; Asian packs fetched automatically via Google Play Asset Delivery only when you enable them.">
+                                ඔබ තෝරන විට පමණක් Google Play Asset Delivery හරහා download වන යුරෝපීය හා ආසියානු භාෂා 10.
+                            </p>
+                            <div class="lang-pill-list">
+                                <span class="lang-chip highlight">Español <small>Spanish • es</small></span>
+                                <span class="lang-chip highlight">Français <small>French • fr</small></span>
+                                <span class="lang-chip highlight">Português <small>Portuguese • pt</small></span>
+                                <span class="lang-chip highlight">Deutsch <small>German • de</small></span>
+                                <span class="lang-chip highlight">Italiano <small>Italian • it</small></span>
+                                <span class="lang-chip highlight">Türkçe <small>Turkish • tr</small></span>
+                                <span class="lang-chip highlight">Русский <small>Russian • ru</small></span>
+                                <span class="lang-chip highlight">اردو <small>Urdu • ur</small></span>
+                                <span class="lang-chip highlight">Bahasa Melayu <small>Malay • ms</small></span>
+                                <span class="lang-chip highlight">Filipino <small>fil</small></span>
+                            </div>
+                        </div>
+                        <div class="lang-group-foot"
+                             data-si="es, fr, pt, de, it, tr, ms, fil සඳහා Latin Autocorrect &amp; Bigrams + සැහැල්ලු APK ප්‍රමාණය!"
+                             data-en="Includes Latin autocorrect &amp; next-word bigrams for es, fr, pt, de, it, tr, ms, fil — while keeping base APK slim!">
+                            es, fr, pt, de, it, tr, ms, fil සඳහා Latin Autocorrect &amp; Bigrams + සැහැල්ලු APK ප්‍රමාණය!
+                        </div>
+                    </article>
+                </div>
+
+                <!-- 16 App UI Languages + Smart v5.0.2 Strip -->
+                <div class="lang-ui-bar">
+                    <div class="lang-ui-head">
+                        <div>
+                            <span class="lang-group-badge emerald mono" style="margin-bottom: 6px;" data-si="16 APP UI LOCALES • ANDROID 13+ SYNC" data-en="16 APP UI LOCALES • ANDROID 13+ SYNC">16 APP UI LOCALES • ANDROID 13+ SYNC</span>
+                            <h3 style="font-size: 1.08rem; font-weight: 800; color: #fff;"
+                                data-si="ඇප් එකේ Settings සහ Setup තිර භාෂා 16කින් (ඔබේ කැමති භාෂාවෙන්)"
+                                data-en="Full App Settings &amp; Onboarding Localized in 16 Languages">
+                                ඇප් එකේ Settings සහ Setup තිර භාෂා 16කින් (ඔබේ කැමති භාෂාවෙන්)
+                            </h3>
+                        </div>
+                        <a href="#download" class="btn btn-primary btn-sm" data-si="v5.0.2 ලබාගන්න" data-en="Get v5.0.2">v5.0.2 ලබාගන්න</a>
+                    </div>
+                    <div class="lang-ui-chips">
+                        <span class="lang-ui-chip">English</span>
+                        <span class="lang-ui-chip">සිංහල (Sinhala)</span>
+                        <span class="lang-ui-chip">தமிழ் (Tamil)</span>
+                        <span class="lang-ui-chip">हिन्दी (Hindi)</span>
+                        <span class="lang-ui-chip">العربية (Arabic)</span>
+                        <span class="lang-ui-chip">Bahasa Indonesia</span>
+                        <span class="lang-ui-chip">Español (Spanish)</span>
+                        <span class="lang-ui-chip">Français (French)</span>
+                        <span class="lang-ui-chip">اردو (Urdu)</span>
+                        <span class="lang-ui-chip">Português</span>
+                        <span class="lang-ui-chip">Deutsch (German)</span>
+                        <span class="lang-ui-chip">Italiano (Italian)</span>
+                        <span class="lang-ui-chip">Türkçe (Turkish)</span>
+                        <span class="lang-ui-chip">Русский (Russian)</span>
+                        <span class="lang-ui-chip">Bahasa Melayu</span>
+                        <span class="lang-ui-chip">Filipino</span>
+                    </div>
+                    <div class="lang-v5-notes">
+                        <div class="lang-v5-note">
+                            <strong style="color: var(--cyan); display:block; margin-bottom:2px;" data-si="🎙️ Enabled-Only Voice &amp; Translator" data-en="🎙️ Enabled-Only Voice &amp; Translator">🎙️ Enabled-Only Voice &amp; Translator</strong>
+                            <span data-si="ඔබ කීබෝඩ් එකේ ON කළ භාෂා පමණක් Voice Typing හා Translator මෙනු වල පෙන්වයි."
+                                  data-en="Voice Typing and Translator dropdowns show only the languages you have enabled.">ඔබ කීබෝඩ් එකේ ON කළ භාෂා පමණක් Voice Typing හා Translator මෙනු වල පෙන්වයි.</span>
+                        </div>
+                        <div class="lang-v5-note">
+                            <strong style="color: var(--emerald); display:block; margin-bottom:2px;" data-si="🖼️ Play On-Demand HD Wallpapers" data-en="🖼️ Play On-Demand HD Wallpapers">🖼️ Play On-Demand HD Wallpapers</strong>
+                            <span data-si="Theme Wallpapers විවෘත කළ විට පමණක් stock රූප 25 auto-download වේ (කුඩා APK එකක්)."
+                                  data-en="25 stock HD wallpapers download automatically on-demand when opening Theme Wallpapers.">Theme Wallpapers විවෘත කළ විට පමණක් stock රූප 25 auto-download වේ (කුඩා APK එකක්).</span>
+                        </div>
+                        <div class="lang-v5-note">
+                            <strong style="color: #a5b4fc; display:block; margin-bottom:2px;" data-si="⌨️ Latin Autocorrect &amp; Bigrams" data-en="⌨️ Latin Autocorrect &amp; Bigrams">⌨️ Latin Autocorrect &amp; Bigrams</strong>
+                            <span data-si="Indonesian, Spanish, French, Portuguese, German, Italian, Turkish, Malay, Filipino සඳහා ඊළඟ වචන යෝජනා."
+                                  data-en="Smart next-word suggestions &amp; autocorrect across all 9 Latin-script global packs.">Indonesian, Spanish, French, Portuguese, German, Italian, Turkish, Malay, Filipino සඳහා ඊළඟ වචන යෝජනා.</span>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
